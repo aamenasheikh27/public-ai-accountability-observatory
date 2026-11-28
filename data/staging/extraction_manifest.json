@@ -1,0 +1,119 @@
+{
+  "created_at": "2026-11-28T20:14:44.913875+00:00",
+  "extraction_version": "0.1.0",
+  "sources": [
+    {
+      "extracted_text_path": "extraction/SRC-0001.txt",
+      "extracted_text_sha256": "97b52dcb2dd2036b7eac92798682e59b6b3820d168bb5cbb269d4fd2143bf3e5",
+      "filename": "2026-02-11-assessment-algorithmic-impact-assessment-aia-production-phase-cva-chatbot-only.docx",
+      "method": "python-docx",
+      "raw_sha256": "8dc518a15c743d3e6aaba6d614d0d0a6f4fc9c1b91873f353da14200c171c985",
+      "source_id": "SRC-0001"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0002.txt",
+      "extracted_text_sha256": "cbf2875727fa061461f884fc2593b704f2ac45f129ca0ae322c79b042856227f",
+      "filename": "aia-en-acessible.pdf",
+      "method": "pypdf",
+      "raw_sha256": "552445ef49f2edb31226ad6ec6cc35baa37fafd9bb02552a844698a55ddbe2f5",
+      "source_id": "SRC-0002"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0003.txt",
+      "extracted_text_sha256": "4c0fbe6bf57f7dcf5c24f044f237a430ed0403c53f2c871f2975b6cb87edda2e",
+      "filename": "aia-export-compliance-dashboard-en.pdf",
+      "method": "pypdf",
+      "raw_sha256": "fffa030c1fc19a674f8c093be48991acef5df0e22a6870234a246cc44f598a96",
+      "source_id": "SRC-0003"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0004.txt",
+      "extracted_text_sha256": "e27fd8366c58ec6d5977f8a4cfa5d8f7608b07f3a7e09c6fa73faa6a26dc30b4",
+      "filename": "aia_roec_en_revised3.pdf",
+      "method": "pypdf",
+      "raw_sha256": "b95b5b94e54811af1fd271c6ab9e9b6befcb947655809b5bcc31e67267d438c8",
+      "source_id": "SRC-0004"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0005.txt",
+      "extracted_text_sha256": "eb30ab6bb94eda692d8361329355bc50330595ba734c3093ad2840e9c1fb0d78",
+      "filename": "algorithmic-impact-assessment-cbsa-assessment-and-revenue-management-carm.pdf",
+      "method": "pypdf",
+      "raw_sha256": "527a76f7c49c33b52940250829d7fe0761c9b78c78968eb0f08d447154593d8d",
+      "source_id": "SRC-0005"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0006.txt",
+      "extracted_text_sha256": "c2e5fcb1ab37e8a47dd1e57ab8850a55cb82e982e3597dd4c24a8313629b2921",
+      "filename": "annex-a.-algorithmic-impact-assessment-facial-recognition-system-en.pdf",
+      "method": "pypdf",
+      "raw_sha256": "1ffd39cabb9abaa7a7f50aaf56fd6cb4f8acc61b6111fc494c077d632bbc750e",
+      "source_id": "SRC-0006"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0007.txt",
+      "extracted_text_sha256": "08757b395de8ff940e454085d46bb078e36c46b21359bb7e2e97d386bcddb05f",
+      "filename": "cbsa-traveller-compliance-indicator-tci-algorithmic-impact-assessment-aia.pdf",
+      "method": "pypdf",
+      "raw_sha256": "35163f6e52a40cafc53a286d2c0561296a1c2e2492427778eba521f9eb0910db",
+      "source_id": "SRC-0007"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0008.txt",
+      "extracted_text_sha256": "fc43c7f603999419a0e57ac2b2443a444cdd487b149ec010f33add36d7bb868f",
+      "filename": "esina-aia_en-2025-09-02.pdf",
+      "method": "pypdf",
+      "raw_sha256": "432f0a562070d8d7d054296602017fcf8ec7287b1fc330d452d889695d555304",
+      "source_id": "SRC-0008"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0009.txt",
+      "extracted_text_sha256": "2f7262a7cd14ff400348fc7cd01654a21a97fa01543ef2caf1e09188c32b6e3d",
+      "filename": "establishment-based-risk-assessment-model-for-food-establishments-august2026.pdf",
+      "method": "pypdf",
+      "raw_sha256": "9c493d7c64bf894b37ed7b36f14e65a4e041a378cb9bb65ee5e32db868475390",
+      "source_id": "SRC-0009"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0010.txt",
+      "extracted_text_sha256": "44eafea09b9bf1ae3ee58c48850bc07f7f5e404adf34a81e9788abbe97729b1a",
+      "filename": "f01253979-annex-a-aia-on-cuaet-automation-en.pdf",
+      "method": "pypdf",
+      "raw_sha256": "8a9d884be87116657a37d8c5465a50482d3b2ea0430d71a5db0b4ed6448afc23",
+      "source_id": "SRC-0010"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0011.txt",
+      "extracted_text_sha256": "141bd76dbd1d027f6b0e5ab1d2c0be866957e9b6a28ed3237256f9710f6dd0f7",
+      "filename": "iaam-aia_en-2025-10-28.pdf",
+      "method": "pypdf",
+      "raw_sha256": "2125e17e22cb0191b79bd386fd496e7895616d7b5d1c4d7d84b7e1e6208e14b3",
+      "source_id": "SRC-0011"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0012.txt",
+      "extracted_text_sha256": "63623f2b17a20193d97b955bef6f58f379ff7d84a4f925b48627eaf6bbc409d9",
+      "filename": "pact-aia_en.pdf",
+      "method": "pypdf",
+      "raw_sha256": "99ace9992f894d9fec175f25d8d61bcc04ad858d60401a747d4e83339160ed98",
+      "source_id": "SRC-0012"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0013.txt",
+      "extracted_text_sha256": "700256f4a9d735e6ac01c423c4fdb8ab9f5104447be60e327c6d383c7e5b3c10",
+      "filename": "prairiescan-aia-oct-2026-en.pdf",
+      "method": "pypdf",
+      "raw_sha256": "8088c9a5c744c02a7543d58d2c15ca51a805403be2cabf60b2542c80ea848c9a",
+      "source_id": "SRC-0013"
+    },
+    {
+      "extracted_text_path": "extraction/SRC-0014.txt",
+      "extracted_text_sha256": "6ca1f3693a8e2e2f6263d5778a40c6f9b64b3f96cbe4b371c6ea9fe951ae307b",
+      "filename": "summary-for-publication-passport-facial-recognition-system-gba-plus.pdf",
+      "method": "pypdf",
+      "raw_sha256": "6f113d979e4ee9ba55ac032ad939a44a412eac981c39beabf0fc7a2912f8517e",
+      "source_id": "SRC-0014"
+    }
+  ],
+  "warning": "Derived text and literal candidates are unverified staging artifacts; review against originals."
+}

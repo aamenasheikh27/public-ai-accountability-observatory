@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ai-system.schema.json",
+  "title": "Verified AIA Dataset AI System Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["system_key", "department_key", "system_name", "system_description", "system_type", "is_ai_supported"],
+  "properties": {
+    "system_key": {"type": "string", "pattern": "^SYS-[0-9]{4,}$"},
+    "department_key": {"type": "string", "pattern": "^DEP-[0-9]{4,}$"},
+    "system_name": {"type": "string", "minLength": 1},
+    "system_description": {"type": ["string", "null"]},
+    "system_type": {"type": ["string", "null"]},
+    "is_ai_supported": {"type": "boolean"}
+  }
+}

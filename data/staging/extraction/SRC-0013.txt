@@ -1,0 +1,811 @@
+[page:1]
+Algorithmic Impact Assessment Results 
+Version: 1.0.1 
+ Section 1: Impact Level : 2 
+ Current Score: 63 
+Raw Impact Score: 63 
+Mitigation Score: 51 
+ Section 2: Requirements Specific to Impact Level 2 
+Notice 
+Plain language notice posted through all service delivery channels in use (Internet, in person, 
+mail or telephone). 
+Explanation 
+The explanation from level I is published. 
+In addition, a more detailed, meaningful, plain language, explanation is provided to the client with 
+any decision that results in the denial of a benefit or service, or involves a regulatory action. 
+This explanation must inform the client of the reason or justification of the administrative 
+decision. This involves a clear and client-focused description of how the automated decision 
+system came to the output it did, including: 
+the principal factors that led to it, such as, where appropriate, a description of the decision 
+tree, scoring or weights of certain factors, and 
+how the automated decision system output was used by human officers 
+The client must also be provided with the link to the published level I explanation. 
+Peer review 
+Consult at least one of the following qualified experts and publish the complete review or a plain 
+language summary on a Government of Canada website: 
+Experts from a federal, provincial, territorial or municipal government institution 
+Faculty members of a post-secondary institution 
+Researchers from a relevant non-governmental organization 
+Contracted third-party vendor with a relevant specialization 
+A data and automation advisory board specified by Treasury Board of Canada Secretariat 
+Gender-based Analysis Plus 
+Ensure that the Gender-based Analysis Plus has been consulted with your department's diversity 
+and inclusion experts and includes: 
+An assessment of how the automation project might impact different population groups. This 
+
+[page:2]
+includes consideration of the impacts of the automated decision system and data used in the 
+project, as well as the likely impact of the final decision. Where possible, cite the data used to 
+assess the impacts. It is recommended that the data be gender-disaggregated and include 
+other intersecting identity factors such as age, disability and race. If the data is unavailable, 
+identify where the data gaps exist 
+Details of planned or existing measures to address risks identified through the Gender-based 
+Analysis Plus or other assessments 
+Training 
+Role-based training on how to appropriately use and explain the functionalities of the automated 
+decision system, at a high level. 
+Ensuring human involvement 
+The system may make decisions and assessments without direct human involvement. 
+Humans are to be involved in system quality assurance and can intervene in the making of 
+decisions by the system where appropriate. 
+Approval for the system to operate 
+Assistant deputy minister responsible for the program. 
+Other requirements 
+The Directive on Automated Decision-Making also includes other requirements that must be met 
+for all impact levels. 
+ Link to the Directive on Automated Decision-Making 
+Contact your institution's ATIP office to discuss the requirement for a Privacy Impact 
+Assessment as per the Directive on Privacy Impact Assessment. 
+Section 3: Questions and Answers
+ Section 3.1: Project Details 
+Project Details 
+1. Name of Respondent 
+Hicham Aitelmaalem/Liane Inglis 
+2. Job Title 
+Director General -Transformation (PrairiesCan)/Strategic Advisor & 
+Transformation Lead, Office of the President (PacifiCan) 
+3. Department 
+ Western Economic Diversification (Department of) 
+4. Teams consulted on completion of the Algorithmic Impact Assessment 
+Business Systems, Transformation, IT, PSD, Privacy/ATIP , Legal. 
+5. Project Title 
+
+[page:3]
+PacifiCan/PrairiesCan AI Assessment Tool: Officer-directed tool supporting 
+application completeness reviews, integrity checks, eligibility assessments, 
+project scoring, and Assessment Review and Recommendation (ARR) 
+drafting. 
+6. Departmental Program (from Departmental Results Framework) 
+Businesses 
+7. Project Phase 
+ Implementation  [ Points: 0 ] 
+8. Provide a project description: 
+The AI Assessment Tool is an officer-operated analytical support tool 
+developed using a Microsoft platform to assist PacifiCan/PrairiesCan 
+business officers in assessing funding applications. It does not make 
+decisions, approve or reject applications, or operate independently. Officers 
+initiate and direct each assessment, provide the application materials, review 
+all outputs, and remain responsible for all conclusions, recommendations, and 
+decisions. 
+The tool follows a structured, gated workflow using program-specific 
+guidance, eligibility criteria, scoring matrices, templates, and approved 
+sources. It supports officers by inventorying application materials, organizing 
+evidence, identifying missing information, highlighting inconsistencies, 
+conducting preliminary completeness and eligibility analyses, supporting 
+project scoring, and drafting assessment documentation. The tool requires 
+officer review before proceeding between assessment stages and before 
+outputs can be used. 
+All outputs are advisory. Findings are linked to source evidence, uncertainties 
+are flagged for officer review, and a quality assurance step validates 
+grounding, consistency, and completeness. The tool supports consistent and 
+efficient analysis while preserving human judgment, oversight, and 
+accountability throughout the assessment process 
+ Section 3.2: Impact Questions and Answers 
+Reasons for Automation 
+1. What is motivating your team to introduce automation into this decision-making process? 
+(Check all that apply) 
+ Improve overall quality of decisions 
+ Lower transaction costs of an existing program 
+ Perform tasks that humans could not accomplish in a reasonable period of 
+time 
+ Use innovative approaches 
+ Other (specify) 
+2. Please describe 
+Supports more efficient and consistent assessment of funding applications 
+by helping officers review application materials, identify gaps, organize 
+evidence, and prepare draft assessment content. The tool is intended to 
+improve service delivery and support client-centered processing while 
+maintaining officer oversight and decision-making authority. 
+
+[page:4]
+3. What are the client needs the system will address?  Describe how client needs have been 
+identified. 
+Clients expect timely, consistent, and well-supported assessments of funding 
+applications. The tool is intended to reduce administrative effort associated 
+with reviewing application materials, identifying missing information, and 
+preparing assessments, allowing officers to focus on higher-value analysis 
+and client engagement. 
+4. Describe any positive impacts on clients and Canadian society that the system is expected to 
+have. 
+By supporting officers in reviewing application packages and preparing 
+assessments, the tool is expected to improve consistency, reduce time spent 
+on repetitive administrative activities, support service standards, and 
+contribute to a more efficient client experience. 
+5. How effective will the system likely be in meeting client needs?
+ Very effective  [ Points: +0 ] 
+6. Describe why effectiveness is as selected. 
+The tool assists officers with tasks such as identifying missing information, 
+organizing evidence, conducting preliminary assessments against established 
+program criteria, and preparing draft assessment content. This is expected to 
+reduce the time required to complete application reviews while maintaining 
+officer oversight. 
+7. Describe how you will ensure that the system is confined to addressing the client needs 
+identified. 
+The tool is designed as an officer-directed assessment support tool and is 
+limited to assisting with application review activities such as completeness 
+verification, integrity review, eligibility assessment, project scoring, and draft 
+assessment documentation, which helps expedite the due diligence and the 
+execution of the contribution agreements in response to clients' needs. The 
+tool cannot approve or reject applications, make funding decisions, or proceed 
+through assessment stages without officer direction. Officers review 
+supporting evidence, validate outputs, and may accept, modify, or reject draft 
+analyses before they are used in the assessment process. The tool is also 
+constrained to using approved program criteria, guidance, and trusted sources 
+when conducting assessments. 
+8. Describe any trade-offs between client interests and program objectives that you have 
+considered during the design of the project. 
+The primary trade-off considered was between improving assessment 
+efficiency and maintaining appropriate human oversight. While the tool is 
+intended to help officers review applications and prepare assessments more 
+efficiently, it has been designed to ensure that officers remain responsible for 
+reviewing evidence, validating outputs, exercising professional judgment, and 
+making all assessment and funding decisions. The tool provides analytical 
+support and draft assessment content, but does not make decisions or 
+operate independently. This approach is intended to improve efficiency and 
+consistency while preserving fairness, transparency, and accountability in the 
+assessment process resulting in enhanced responsiveness to clients and 
+Canadians. 
+9. Describe any improvements, benefits, or advantages your department expects from using an 
+
+[page:5]
+automated system. 
+The tool will assist officers with completeness verification, application 
+integrity review, eligibility assessment, project scoring, and draft ARR 
+preparation. It analyzes application materials against established program 
+criteria and produces draft analytical outputs, supporting evidence, and 
+rationale for officer review. This is expected to enhance efficiency and 
+responsiveness to clients by reducing time spent on repetitive administrative 
+activities and help officers focus on analysis, judgment, and client service. 
+10. What are your current program indicators, service standards or performance targets? 
+The service standard is 90 days from complete full application to funding 
+decision. 
+11. What is your current performance level against these indicators, standards or targets? 
+This service standard is currently being met. 
+12. How do you expect the system will change performance against your program indicators, 
+service standards or performance targets? 
+The tool is expected to improve the efficiency of application review and 
+assessment activities by reducing the time required for document review, 
+evidence gathering, completeness verification, and preparation of draft 
+assessment materials. This objective is to reduce the overall processing time 
+by 40%. 
+13. Have alternative non-automated processes been considered? 
+ Yes  [ Points: +0 ] 
+14. If non-automated processes were considered, why was automation identified as the 
+preferred option? 
+Maintaining existing operating models is no longer a viable option. The 
+department is facing a compound risk environment: it is being called upon to 
+deliver an expanding portfolio of complex programs and improve efficiency 
+while operating under strict fiscal constraints. Attempting to meet these 
+heightened expectations through legacy processes, fragmented resources, 
+and outdated delivery models creates critical operational bottlenecks, 
+accelerates workforce burnout, and elevates the risk of service delivery failure 
+– hence the need for practical automation solutions.   The automation option 
+is considered the preferred options as it would enable the department to 
+enhance its program delivery efficiency and its responsiveness to Canadians.  
+The tool can review large application packages and compare information 
+against established program criteria more quickly than manual processes 
+alone. It produces draft findings, scoring analyses, supporting rationale, and 
+draft assessment content for officer review. Officers however remain 
+responsible for validating evidence, refining assessments, and making all 
+decisions. 
+15. What would be the consequence of not deploying the system?
+ Service cannot be delivered in a timely or efficient manner 
+ Service delivery cannot achieve performance targets 
+ Other (specify) 
+16. Describe 
+Given the increased programming administration demands on the 
+department, automation is necessary to deliver programming in a timely and 
+
+[page:6]
+efficient manner while also working to enhance service standards and 
+responsiveness to Canadians. 
+Risk Profile 
+17. Is the project within an area of intense public scrutiny (for example, because of privacy 
+concerns) and/or frequent litigation? 
+ Yes  [ Points: +3 ] 
+18. Does the line of business serve equity denied groups? 
+ Yes  [ Points: +3 ] 
+19. Indicate which equity denied groups are served and describe your mitigation strategies to 
+prevent adverse impacts for these groups. 
+Potentially affected groups include Indigenous peoples, racialized 
+communities, women, persons with disabilities, youth, 2SLGBTQI+ people, 
+official-language minority communities and applicants facing digital or 
+documentation barriers. Mitigations include using only relevant program 
+criteria and policies, source-linked outputs, monitoring for differential 
+performance, a manual assessment alternative, and mandatory officer review. 
+The officer may accept, modify or reject every AI output and makes the final 
+decision. The tool is for internal use only and does not impact or alter a 
+client's ability to submit an application. 
+20. Are there any population groups that the automated decision system should not be applied 
+to? 
+ No  [ Points: +0 ] 
+21. Has the system been assessed to understand whether it would create or exacerbate barriers 
+for persons with disabilities, and are measures in place to address any identified issues?
+ No assessment has been conducted.  [ Points: +4 ] 
+22. Could the automated decision-system be at heightened risk of being an exploitation target 
+for malicious actors (for example, fraud for financial gain)? 
+ Yes  [ Points: +3 ] 
+23. Have potential issues or harms with the existing service delivery approach been raised by 
+clients or their representatives, the media, audits or parliamentary committees? 
+ No  [ Points: +0 ] 
+24. Have you submitted a concept case to TBS and presented the project to the Government of 
+Canada Enterprise Architecture Review Board? 
+ No  [ Points: +0 ] 
+Project Authority 
+25. Will you require new policy or legal authority for this project? 
+ No  [ Points: +0 ] 
+26. Indicate why you have chosen the response. 
+The tool supports existing grants and contributions administration and does 
+not create a new benefit, eligibility rule or decision-maker. It produces advisory 
+analysis only; an authorized officer validates the evidence and makes the final 
+
+[page:7]
+recommendation or decision. 
+About The System 
+27. Check which of the following capabilities apply to your system. 
+ Text and speech analysis: Analyzing large data sets to recognize, process, and 
+categorize text, speech and voice, and make recommendations based on the 
+categorization 
+ Risk assessment: Analyzing large data sets to identify patterns and 
+recommend courses of action and in some cases trigger specific actions 
+ Content generation: Analyzing large data sets to categorize, process, triage, 
+personalize, and serve specific content for specific contexts 
+ Process optimization and workflow automation: Analyzing large data sets to 
+identify any anomalies, cluster patterns, predict outcomes or ways to 
+optimize; and automate specific workflows 
+ Other (Specify) 
+28. Describe 
+Text and speech analysis - The tool reads submitted application packages  
+and extracts and categorizes evidence and produces an evidence map used 
+to support the findings. 
+29. Who developed the system? 
+ Your institution  [ Points: +0 ] 
+30. Who configured the system?
+ Your institution  [ Points: +0 ] 
+31. Is the system:
+ Commercial off the shelf (COTS)  [ Points: +2 ] 
+32. Has the product been customized to add functionality beyond what is available off the shelf?
+ Yes  [ Points: +0 ] 
+33. Specify what has been customized and who performed the customization. 
+The AI Assessment Tool is a departmentally configured assessment support 
+tool built using a Microsoft platform. The PrairiesCan and PacifiCan 
+Transformation teams, supported by the shared IT team, configured the 
+platform technology with custom instructions, program-specific knowledge 
+sources, a gated workflow, officer confirmations, assessment report 
+templates, quality checks, and integrations with approved departmental tools. 
+No foundational model was trained or fine-tuned by the departments. 
+34. Have you assigned accountability in your institution for the design, development, and 
+maintenance, of the system? 
+ Yes  [ Points: +0 ] 
+35. Is there a group in your institution responsible for identifying and implementing 
+opportunities for improvement? 
+ Yes  [ Points: +0 ] 
+36. Does your system conform with the appropriate clauses of standard CAN/ASC EN 301 
+549:2024, Accessibility requirements for Information and Communication Technology (ICT) 
+
+[page:8]
+products and services? 
+ Yes  [ Points: +0 ] 
+37. Is a non-automated alternative planned and available in the event the automated decision 
+system was unavailable for an extended period of time? 
+ Yes  [ Points: +0 ] 
+38. Is there a process in place to grant, monitor, and revoke access permission to the system?
+ Yes  [ Points: +0 ] 
+39. The impacts that the development, operation, and maintenance of the system could have on 
+the ongoing sustainability of an environmental ecosystem, may be:
+ Little to no impact  [ Points: +1 ] 
+40. Describe why the impacts resulting from the system's development, operations and 
+maintenance are as selected. 
+The AI Assessment Tool uses an existing Microsoft cloud platform and does 
+not require departmental training of a foundation model or dedicated 
+departmental compute infrastructure. Incremental impacts are expected from 
+cloud processing and storage associated with Tool use. Usage and 
+architecture should be reviewed as the pilot scales. 
+About the Algorithm 
+41. The algorithm used will be a (trade) secret 
+ No  [ Points: +0 ] 
+42. The algorithmic process will be difficult to interpret or to explain
+ Yes  [ Points: +3 ] 
+43. Is the algorithm (Check all that apply):
+ Based on rules developed from laws and policy and/or using human expertise 
+(for example, if/then statements)  [ Points: 0 ] 
+ Based on patterns in data identified by the AI model (for example, neural 
+network, deep learning)  [ Points: +1 ] 
+44. If the automated decision-system is model based, is the model inference (select all that 
+apply): 
+ Probabilistic (infer several models to explain data)  [ Points: +1 ] 
+45. Is the model: 
+ Generative (for example, linear discriminant analysis, naïve Bayes)  [ Points: +1 ] 
+46. Describe the model being used. 
+The AI Assessment Tool uses a Microsoft-managed generative foundation 
+model made available through the current platform. The Tool is grounded in 
+approved departmental program documents, eligibility and assessment 
+criteria, standard operating procedures, and templates. The exact production 
+model and version should be confirmed from the deployed environment 
+before submission. 
+47. Explain why you chose the model 
+The model was selected because it is supported within the approved platform 
+
+[page:9]
+and can analyze unstructured application documents, retrieve relevant 
+program guidance, identify gaps and inconsistencies, provide preliminary 
+analysis with supporting evidence and rationale, and produce draft 
+assessment outputs for officer review. 
+48. Will the algorithm continue to learn and evolve as it is used?
+ No  [ Points: +0 ] 
+49. Does the algorithm consider protected characteristics to make its decisions or 
+recommendations? 
+ No  [ Points: +0 ] 
+50. Have you evaluated whether variables that the system bases its decisions or 
+recommendations on could be proxies for protected characteristics? 
+ No  [ Points: +2 ] 
+51. Describe why you have not evaluated whether variables could be proxies for protected 
+characteristics. 
+They are outside the actual AI tool and accounted for in the program 
+parameters. 
+About the Decision 
+52. Describe the administrative decision(s) that is being supported or made by the algorithm. 
+There is no decision-making functionality within the tool. The tool supports 
+the assessment of grants and contributions applications by providing 
+preliminary analysis related to completeness, application integrity, eligibility, 
+project scoring, and draft assessment documentation. These outputs assist 
+business officers in evaluating applications and preparing assessments. The 
+tool does not approve or reject applications, make funding decisions, or 
+provide final recommendations. All outputs are reviewed and validated by a 
+business officer, who remains responsible and accountable for the 
+assessment and any resulting funding recommendation or decision. 
+53. Does the decision pertain to any of the categories below (check all that apply). Note that the 
+examples in brackets are not exhaustive. 
+ Economic interests (grants and contributions, tax benefits, debt collection)  [ Points: +1 ] 
+Impact Assessment 
+54. Which of the following best describes the type of automation you are planning? 
+ Partial automation (the system will contribute to administrative decision-
+making by supporting an officer with assessments, recommendations, 
+intermediate decisions, or other outputs)  [ Points: +2 ] 
+55. Describe the role of the system in the decision-making process. 
+The AI Assessment Tool is an officer-directed assessment support tool. It 
+supports business officers by providing preliminary completeness and 
+integrity findings, preliminary eligibility analysis, project-scoring support, 
+supporting evidence and rationale, identified gaps and inconsistencies, client 
+follow-up drafts, and draft ARR content. The Tool uses a gated workflow and 
+does not approve or reject applications, make funding decisions, or complete 
+assessments independently. Officers review and validate the source evidence 
+
+[page:10]
+and may accept, modify, or reject outputs. Business officers remain 
+responsible for all recommendations, decisions, and funding outcomes. 
+56. Will the system be making decisions or assessments that require judgment or discretion?
+ No  [ Points: +0 ] 
+57. Describe. 
+The tool does not make administrative decisions, approve or reject 
+applications, or determine funding outcomes. All outputs are reviewed, 
+validated, and acted upon by a business officer, who remains responsible for 
+the assessment and any resulting recommendations or decisions. The tool 
+contributes to administrative decision-making by supporting business officers 
+with preliminary analyses of application completeness, integrity, eligibility, 
+project scoring, and draft assessment documentation. 
+58. Will this project have major impacts on staff, either in terms of their numbers or their roles?
+ No  [ Points: +0 ] 
+59. Describe the criteria used to evaluate client data and the operations applied to process it. 
+The tool evaluates client-submitted application information against 
+established program criteria, including completeness requirements, 
+application integrity checks, eligibility criteria, and project scoring criteria. The 
+tool inventories application materials, extracts and organizes relevant 
+evidence, identifies missing or inconsistent information, compares 
+information to program requirements, and generates draft analytical outputs, 
+scoring rationales, and assessment documentation for officer review. All 
+outputs are supported by source evidence and remain subject to officer 
+validation and judgment. 
+60. Describe the output produced by the system and any relevant information needed to 
+interpret it in the context of the administrative decision. 
+The tool produces draft assessment outputs including completeness findings, 
+integrity review findings, eligibility assessments, project scoring analyses, 
+supporting rationale, evidence maps, and draft Assessment Review and 
+Recommendation (ARR) content. Outputs identify the source information 
+used, highlight gaps or inconsistencies, and provide the rationale supporting 
+the analysis. These outputs are intended to support business officers in 
+assessing applications and preparing documentation. All outputs are advisory 
+and must be reviewed, validated, and, where necessary, modified by a 
+business officer before they are used in the assessment process. 
+61. Will the system perform an assessment or other operation that is not currently completed by 
+a human? 
+ No  [ Points: +0 ] 
+62. Is the system used by a different part of the organization than the ones who developed it?
+ Yes  [ Points: +2 ] 
+63. Are the impacts resulting from the decision reversible?
+ Reversible  [ Points: +1 ] 
+64. How long could impacts from the decision last?
+ Impacts are most likely to be brief  [ Points: +1 ] 
+
+[page:11]
+65. Describe why the impacts resulting from the decision are as selected, including potential 
+risks identified and mitigations in place. 
+Human oversight is required to review and validate any analysis and 
+recommendations completed by the agent. The tool itself does not make any 
+final decisions. 
+66. The impacts that the decision could have on the rights or freedoms of individuals may be:
+ Little to no impact  [ Points: +1 ] 
+67. Describe how this impact level was determined. Include which human rights frameworks 
+were assessed, potential risk that were identified and mitigations put in place. 
+The tool drafts completeness, eligibility, scoring and ARR content but cannot 
+approve, reject or fund an application. Officers review source evidence, may 
+accept, modify or reject outputs, and make every final decision. 
+68. The impacts that the decision could have on the equality, dignity, privacy, and autonomy of 
+individuals may be: 
+ Little to no impact  [ Points: +1 ] 
+69. Describe why the impacts resulting from the decision are as selected, including potential 
+risks identified and mitigations in place. 
+The tool itself does not provide final decisions. Human oversight is required 
+for all aspects of the output provided by the tool. 
+70. The impacts that the decision could have on the health and well-being of individuals may be:
+ Little to no impact  [ Points: +1 ] 
+71. Describe why the impacts resulting from the decision are as selected, including potential 
+risks identified and mitigations in place. 
+The tool itself does not provide final decisions. Human oversight is required 
+for all aspects of the output provided by the tool. 
+72. The impacts that the decision could have on the economic interests of individuals may be:
+ Little to no impact  [ Points: +1 ] 
+73. Describe why the impacts resulting from the decision are as selected, including potential 
+risks identified and mitigations in place. 
+The tool itself does not provide final decisions. Human oversight is required 
+for all aspects of the output provided by the tool. 
+74. The impacts that the decision could have on the ongoing sustainability of an environmental 
+ecosystem, may be: 
+ Little to no impact  [ Points: +1 ] 
+75. Describe why the impacts resulting from the decision are as selected, including potential 
+risks identified and mitigations in place. 
+The tool itself does not provide final decisions. Human oversight is required 
+for all aspects of the output provided by the tool. 
+76. Have you assessed system performance for clients with a range of personal and 
+intersectional identity factors (for example, gender, age, race, language, ethnicity, disability) to 
+verify that decisions and outcomes are fair for a diverse group of people, and have the identified 
+disparities been addressed? 
+
+[page:12]
+ No assessment has been conducted  [ Points: +3 ] 
+77. Describe why system performance has not been assessed for clients with a range of 
+personal and intersectional identity factors and what mitigations are in place. 
+The tool is for internal use only and supports officers in assessing 
+applications for for-profit and not-for-profit organizations. The client will still 
+submit applications in the same manner and there is no change to the 
+supporting documentation required. Assessments are still based on the 
+specific program parameters and manual assessment tools and processes 
+are still available for use. 
+78. Have you tested system performance for clients with a variety of different disabilities?
+ No  [ Points: +1 ] 
+79. Describe why system performance has not been assessed across a variety of disabilities. 
+The tool is for internal use only and supports officers in assessing 
+applications for for-profit and not-for-profit organizations. The client will still 
+submit applications in the same manner and there is no change to the 
+supporting documentation required. Assessments are still based on the 
+established program parameters and manual assessment tools and 
+processes are still available for use. 
+80. Are there clients or groups of clients that will experience the most significant negative 
+impacts from the system being used? 
+ No  [ Points: +0 ] 
+81. Describe 
+No specific client group is expected to bear a uniquely significant negative 
+impact because the tool does not change eligibility criteria or make decisions, 
+and a manual process remains available. An officer reviews every AI output 
+and makes the final recommendations 
+82. What proportion of clients will the system be applied to? 
+ Unknown  [ Points: +0 ] 
+83. Describe why the proportion of clients subject to use of tool is unknown. 
+The tool is an internal tool to support officers and is not required to be used at 
+this time. In addition, in this initial implementation phase, the tool will be used 
+for one program to start then expanded to other programs as performance 
+and utilization is assessed along the way. 
+84. The impact of individuals being wrongfully included or overlooked by the system could be:
+ Little to no impact    [ Points: +1 ] 
+85. Describe why the impact of being wrongfully included or overlooked by the system is as 
+selected. 
+Applicants who are not subject to the use of the tool would continue to be 
+assessed using existing manual review processes and the same program 
+criteria. The tool supports efficiency, consistency, and preparation of draft 
+assessment materials, but it does not change the program requirements, 
+assessment criteria, or decision-making authority applied to applicants. All 
+applications remain subject to review and assessment by a business officer. 
+
+[page:13]
+About the Data 
+86. Will the system use personal information as input data? 
+ Yes  [ Points: +2 ] 
+87. Have you verified that the collection of personal information is limited to only what is 
+directly related to a program or activity of your institution? 
+ Yes  [ Points: +0 ] 
+88. Is the personal information of individuals used in a decision-making process that affects 
+those individuals? 
+ Yes  [ Points: +2 ] 
+89. Have you verified whether the system is using personal information in a way that is 
+consistent with: (a) the current personal information banks (PIBs) and privacy impact 
+assessments (PIAs) of your programs or (b) planned or implemented modifications to the PIBs 
+or PIAs that take new uses and processes into account? 
+ Yes  [ Points: +0 ] 
+90. List relevant PIB numbers. 
+PrairiesCan PPU 055 
+91. Will the personal information be shared (check all that apply) 
+ Within your department  [ Points: +1 ] 
+ With another federal department  [ Points: +1 ] 
+92. Is the training and testing data for the system representative of the clients being served? 
+ Unsure  [ Points: +1 ] 
+93. Explain why you are unsure whether the data is representative.  
+Testing has mainly relied on sanitized examples until recent testing on live 
+data was authorized in the UAT environment. Sanitized materials may not 
+reflect the range, complexity, document quality, correspondence, and officer 
+context found in operational cases. Representativeness of operational testing 
+cases has not yet been demonstrated across programs, regions, applicant 
+types, languages, document quality, accessibility needs and relevant 
+intersectional factors.  Departmental documents used to ground the Tool 
+should not be described as training data unless the model is actually trained 
+or fine-tuned. 
+94. Are there biases in the training data that could increase the likelihood of discriminatory 
+outcomes or lead to other impacts on human rights? 
+ Unsure  [ Points: +1 ] 
+95. Explain why you are unsure of whether the data could increase the likelihood of 
+discriminatory outcomes or other impacts on human rights 
+The departments have not trained or fine-tuned the foundation model on 
+application data. The AI Assessment Tool is grounded in approved program 
+documents and processes client packages as inputs. A documented 
+assessment has not yet confirmed whether program criteria, examples, 
+application data, proxy variables, document formats, or model behaviour 
+could produce differential outputs. Testing and monitoring should compare 
+preliminary analyses and draft assessment outputs across representative 
+
+[page:14]
+cases. 
+96. What is the highest security classification of the input data used by the system? (Select one)
+ Protected B  [ Points: +3 ] 
+97. Are there measures in place to ensure the accuracy of the personal information used?
+ Yes  [ Points: +0 ] 
+98. If yes, describe the measures taken to ensure and verify the accuracy of personal 
+information. 
+To ensure accuracy of personal information, clients may correct their 
+information through informal requests to their assigned officer, or may submit 
+a formal request for correction via ATIP .  The client portal administrator may 
+also update contact information associated with their company.  Direct 
+collection and self-correction of contact information supports accuracy of 
+personal information. 
+99. Who controls the data? 
+ Federal Government  [ Points: +1 ] 
+100. Will the system use data from multiple different sources?
+ Yes  [ Points: +2 ] 
+101. Will the system require input data from a network-connected device? (such as Internet of 
+Things, sensor) 
+ No  [ Points: +0 ] 
+102. Will the system interface with other IT systems? 
+ Yes  [ Points: +4 ] 
+103. Who collected the data used for training the system? 
+ Your institution  [ Points: +1 ] 
+104. Who collected the input data used by the system? 
+ Your institution  [ Points: +1 ] 
+105. Describe the input data collected and used by the system, its source, method of collection, 
+and any quality assurance measures in place. 
+The AI Assessment Tool processes client-submitted grants and contributions 
+application packages and related supporting records, which may contain 
+personal, commercial, and financial information. Quality controls include 
+document inventory and integrity reviews, identification of missing or 
+conflicting information, supporting evidence and rationale, officer review and 
+validation of source records, and follow-up with clients where information is 
+incomplete or inconsistent. 
+106. Will the system require the analysis of unstructured data to make an assessment, 
+recommendation or decision? 
+ Yes  [ Points: +0 ] 
+107. What types of unstructured data? (Check all that apply) 
+ Audio and text files  [ Points: +2 ] 
+
+[page:15]
+108. Has there been a decision to exclude certain data? 
+ No  [ Points: +0 ] 
+ Section 3.3: Mitigation Questions and Answers 
+Consultations 
+1. Internal Stakeholders (federal institutions, including the federal public service)
+ Yes  [ Points: +2 ] 
+2. Which internal consultees or partners have you engaged? 
+ Strategic Policy and Planning 
+ Data Governance 
+ Program Policy 
+ Legal Services 
+ Access to Information and Privacy 
+ Communications services 
+ Human Resources 
+ Digital Policy 
+ Client Experience / Client Relationship Management 
+ Other (describe) 
+3. Please describe 
+Led by PacifiCan & PrairiesCan Transformation teams, internal consultation 
+has occurred during development of the systems to ensure needs of all 
+parties are being considered. 
+4. External consultees or partners (groups in other sectors or jurisdictions).
+ No  [ Points: +0 ] 
+5. Identify the consultees or partners and indicate the project lifecycle stage (Concept, Design, 
+Data collection and processing, Building or adapting the model, Testing, Deployment, 
+Production, Monitoring, Decommission) in which engagement took place. 
+Concept/design: PrairiesCan and PacifiCan Transformation, program policy, 
+business officers, shared IT/Architecture, Security, Privacy/ATIP , IM, Legal, 
+Data Governance, Accessibility and Communications were engaged on 
+requirements, controls and governance. Building/testing: program and 
+technical teams configured the platform and officers tested sanitized cases 
+and provided structured feedback. Deployment/production/monitoring: 
+Protected B authorization, PIA/PIB, accessibility, audit, retention and 
+governance approvals remain in progress. 
+6. Did you consult with the clients that will be most impacted by the system? 
+ No  [ Points: +0 ] 
+7. Explain why you did not consult the clients that will be adversely impacted by the system.   
+This tool is strictly for internal use by officers. It does not impact what 
+information is collected and submitted by clients. 
+8. Did you consult with clients or communities that will be adversely impacted by the system? 
+ No  [ Points: +0 ] 
+9. Explain why you did not consult the clients that will be adversely impacted by the system.   
+
+[page:16]
+Direct consultation was not undertaken because the tool is used internally by 
+officers only, does not change client submission requirements or program 
+criteria, and does not make the final decision. The department will engage 
+external clients to obtain input for future considerations. 
+De-risking and Mitigation Measures - Data Quality 
+10. Do you have documented processes in place to test datasets against biases, discrimination, 
+and other unexpected outcomes? This could include experience in applying frameworks, 
+methods, guidelines, or other assessment tools. 
+ No  [ Points: +0 ] 
+11. Have you developed a process to document how data quality issues were resolved during 
+the design process? 
+ Yes  [ Points: +1 ] 
+12. Is the process publicly available? 
+ No  [ Points: +0 ] 
+13. Have you undertaken a Gender-based Analysis Plus (GBA Plus) of the data?
+ No  [ Points: +0 ] 
+14. Do you have a documented process to manage the risk that low quality, outdated or 
+unreliable data is used to make an automated decision? 
+ Yes  [ Points: +2 ] 
+15. Is the process publicly available? 
+ No  [ Points: +0 ] 
+16. Will the data used for this system be posted on the Open Government Portal?
+ No  [ Points: +0 ] 
+De-Risking and Mitigation Measures - Procedural 
+Fairness 
+17. Does the audit trail provide information to trace the chain of legislative authority for the 
+decision and key decision points? 
+ Yes  [ Points: +1 ] 
+18. Are all key decision points in the automated system's logic linked to the relevant legislation, 
+policy or procedures? 
+ Yes  [ Points: +1 ] 
+19. Does the audit trail capture all the recommendations or decisions made by the system? 
+ Yes  [ Points: +2 ] 
+20. Are all key decision points identifiable in the audit trail? 
+ Yes  [ Points: +2 ] 
+21. Is there a process in place to log the instances when overrides were performed? 
+ Yes  [ Points: +2 ] 
+
+[page:17]
+22. Is there an up-to-date log of the changes made to the model and the system? 
+ Yes  [ Points: +2 ] 
+23. Does the audit trail capture information that can be used to help generate an explanation of 
+the decision where required? 
+ Yes  [ Points: +1 ] 
+24. Is the system able to produce reasons for its decisions or recommendations when required? 
+ Yes  [ Points: +2 ] 
+25. Does the audit trail identify precisely which version of the system was used for each 
+decision it supports? 
+ No  [ Points: +0 ] 
+26. Does the audit trail show who the authorized decision-maker is? 
+ Yes  [ Points: +1 ] 
+27. Is there a mechanism to capture feedback by users of the system?
+ Yes  [ Points: +2 ] 
+28. Describe how user feedback informs updates to the system. 
+User feedback, testing results, and comparisons against assessments 
+completed by experienced business officers are used to identify opportunities 
+to improve the tool's instructions, workflows, knowledge sources, and output 
+quality. Updates are implemented and validated through ongoing testing. 
+29. Is there a recourse process established for clients to challenge the decision?
+ Yes  [ Points: +2 ] 
+30. Provide information on the recourse process or link to a website where this is described.  
+Clients will use the existing program-specific process to seek clarification, 
+provide missing or corrected information, request reconsideration where 
+available, raise a complaint, or exercise Privacy Act access/correction rights. 
+31. Does the audit trail include change control processes to record modifications to the system's 
+operation or performance? 
+ Yes  [ Points: +2 ] 
+32. Does the system base its decision or recommendation on all of the information provided by 
+the client? 
+ Yes  [ Points: +2 ] 
+33. Have you undertaken mitigations in algorithm development and model testing to address 
+bias and discrimination? 
+ Yes  [ Points: +2 ] 
+34. Describe the metrics used and any mitigations taken to address identified issues. 
+The tool is designed to inventory uploaded application materials, extract 
+relevant evidence, identify missing or conflicting information, and use the 
+available application package when producing draft analytical outputs. Any 
+gaps, ambiguities, or inconsistencies are for officer review rather than 
+ignored. 
+
+[page:18]
+35. Does the system only consider input data and information relevant to the decision?  
+ Yes  [ Points: +2 ] 
+36. Are the system rules directly relevant to the administrative decision? 
+ Yes  [ Points: +2 ] 
+37. Indicate additional procedural fairness protections in place (check all that apply): 
+ Clear time frame or service standards for timeliness   [ Points: +1 ] 
+ Clients are provided with adequate information about the decision-making 
+process and have the opportunity to meaningfully participate  [ Points: +1 ] 
+ Mechanism for assessing and responding to client feedback   [ Points: +1 ] 
+38. Are there processes in place to ensure impartiality and ethical conduct by the decision-
+maker in the use of the system and its outputs? 
+ Yes  [ Points: +2 ] 
+39. Have you undertaken training on appropriate use and awareness of risks associated with 
+automation bias? 
+ Yes  [ Points: +2 ] 
+40. Will your team be regularly retraining the model or reviewing the rules? 
+ Yes  [ Points: +2 ] 
+41. Do you have monitoring processes in place to detect changes in system performance over 
+time? 
+ Yes  [ Points: +2 ] 
+42. Do you have a process in place to update the system based on the monitoring results? 
+ Yes  [ Points: +1 ] 
+43. Describe 
+Monitoring compares AI outputs with experienced-officer assessments and 
+tracks accuracy, completeness, source grounding, unsupported claims, 
+consistency, usability, exceptions and user feedback. Results will be reviewed 
+by accountable business and technical owners; approved updates to 
+instructions, knowledge sources, workflows or controls will be versioned, 
+tested and documented. Officers review every output and retain final decision 
+authority. 
+De-Risking and Mitigation Measures - Privacy 
+44. If your system uses or creates personal information, have you undertaken a PIA, or updated 
+an existing one? 
+ Yes  [ Points: +2 ] 
+45. Indicate the following in your answer: Title and scope of the PIA; How the automation 
+project fits into the program; and Date of PIA completion or modification. 
+A privacy assessment is being conducted for the Grants and Contributions 
+(Gs&Cs) program. It is scoped to include the entire grants and contributions 
+program from self-assessment to closing. This project fits into the program 
+within the triage and assessment phase. The review is occurring in parallel 
+with the work by the Transformation team. ATIP has an embedded role within 
+the team to provide ongoing advice regarding risk, compliance, and 
+
+[page:19]
+mitigations. The review will inform the amendment to the institutional PIB, and 
+is anticipated to be completed by March 2027. 
+46. Have you designed and built security into your systems from the concept stage of the 
+project? 
+ Yes  [ Points: +2 ] 
+47. Describe 
+The tool will undergo an internal review called Software Service Assessment 
+(SSA) which includes a privacy, IT security, IM, official languages, and 
+accessibility review. 
+48. Have you designed and built privacy into your systems from the concept stage of the 
+project? 
+ Yes  [ Points: +2 ] 
+49. Describe 
+Security considerations were incorporated into the design of the tool through 
+the use of defined trust boundaries, restrictions on data sources, grounding 
+requirements, controls against prompt injection, and requirements that 
+outputs remain subject to officer review and validation. 
+50. Is the information used within a closed system (no connections to the Internet, Intranet or 
+any other system)? 
+ No  [ Points: +0 ] 
+51. If the disclosing of personal information is involved, has an agreement or arrangement with 
+appropriate safeguards been established? 
+ No  [ Points: +0 ] 
+52. Will you de-identify any personal information used or created by the system at any point in 
+the lifecycle? 
+ No  [ Points: +0 ] 

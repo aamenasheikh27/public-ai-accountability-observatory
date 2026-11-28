@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assessment.schema.json",
+  "title": "Verified AIA Dataset Assessment Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id", "assessment_key", "system_key", "department_key", "department_name",
+    "system_name", "assessment_title", "system_purpose", "decision_context",
+    "affected_population", "impact_level", "assessment_score", "publication_date",
+    "update_date", "version_label", "supersedes_assessment_key", "personal_data_use",
+    "human_involvement", "human_override_information", "metadata_reviewed_by",
+    "metadata_reviewed_at", "metadata_verification_status", "researcher_notes"
+  ],
+  "properties": {
+    "source_id": {"type": "string", "pattern": "^SRC-[0-9]{4,}$"},
+    "assessment_key": {"type": "string", "pattern": "^AIA-[0-9]{4,}$"},
+    "system_key": {"type": "string", "pattern": "^SYS-[0-9]{4,}$"},
+    "department_key": {"type": ["string", "null"], "pattern": "^DEP-[0-9]{4,}$"},
+    "department_name": {"type": ["string", "null"], "minLength": 1},
+    "system_name": {"type": ["string", "null"], "minLength": 1},
+    "assessment_title": {"type": ["string", "null"], "minLength": 1},
+    "system_purpose": {"type": ["string", "null"]},
+    "decision_context": {"type": ["string", "null"]},
+    "affected_population": {"type": ["string", "null"]},
+    "impact_level": {"enum": ["1", "2", "3", "4", "unknown"]},
+    "assessment_score": {"type": ["number", "null"]},
+    "publication_date": {"type": ["string", "null"], "format": "date"},
+    "update_date": {"type": ["string", "null"], "format": "date"},
+    "version_label": {"type": ["string", "null"]},
+    "supersedes_assessment_key": {"type": ["string", "null"], "pattern": "^AIA-[0-9]{4,}$"},
+    "personal_data_use": {"type": ["string", "null"]},
+    "human_involvement": {"type": ["string", "null"]},
+    "human_override_information": {"type": ["string", "null"]},
+    "metadata_reviewed_by": {"type": ["string", "null"]},
+    "metadata_reviewed_at": {"type": ["string", "null"], "format": "date-time"},
+    "metadata_verification_status": {"enum": ["pending", "verified", "needs_correction"]},
+    "researcher_notes": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"metadata_verification_status": {"const": "verified"}}},
+      "then": {
+        "properties": {
+          "metadata_reviewed_by": {"type": "string", "minLength": 1},
+          "metadata_reviewed_at": {"type": "string", "format": "date-time"}
+        }
+      }
+    }
+  ]
+}

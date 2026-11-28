@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "department.schema.json",
+  "title": "Verified AIA Dataset Department Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["department_key", "department_name", "department_short_name", "department_url"],
+  "properties": {
+    "department_key": {"type": "string", "pattern": "^DEP-[0-9]{4,}$"},
+    "department_name": {"type": "string", "minLength": 1},
+    "department_short_name": {"type": ["string", "null"]},
+    "department_url": {"type": ["string", "null"], "format": "uri"}
+  }
+}

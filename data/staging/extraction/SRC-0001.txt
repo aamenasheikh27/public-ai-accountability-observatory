@@ -1,0 +1,1400 @@
+[paragraph:1]
+Algorithmic Impact Assessment Results
+
+[paragraph:2]
+Version 1
+
+[paragraph:3]
+Section 1: Impact Level: 1
+
+[paragraph:4]
+Raw Impact Score: 34 
+
+[paragraph:5]
+Mitigation Score: 60 out of 77 = 78% 
+
+[paragraph:6]
+Current Score: 34 out of 167 = 20% (level I) 
+
+[paragraph:7]
+Section 2: Requirements Specific to Impact Level 1
+
+[paragraph:8]
+Notice
+
+[paragraph:9]
+Plain language notice posted through all service delivery channels in use (Internet, in person, mail or telephone).
+
+[paragraph:10]
+Explanation
+
+[paragraph:11]
+The explanation from level I is published.
+
+[paragraph:12]
+In addition, a more detailed, meaningful, plain language, explanation is provided to the client with any decision that results in the denial of a benefit or service or involves a regulatory action.
+
+[paragraph:13]
+This explanation must inform the client of the reason or justification of the administrative
+
+[paragraph:14]
+decision. This involves a clear and client-focused description of how the automated decision system came to the output it did, including:
+
+[paragraph:15]
+the principal factors that led to it, such as, where appropriate, a description of the decision tree, scoring or weights of certain factors, and
+
+[paragraph:16]
+how the automated decision system output was used by human officers
+
+[paragraph:17]
+The client must also be provided with the link to the published level I explanation.
+
+[paragraph:18]
+Peer Review
+
+[paragraph:19]
+Consult at least one of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website:
+
+[paragraph:20]
+Experts from a federal, provincial, territorial or municipal government institution.
+
+[paragraph:21]
+Faculty members of a post-secondary institution.
+
+[paragraph:22]
+Researchers from a relevant non-governmental organization.
+
+[paragraph:23]
+Contracted third-party vendor with a relevant specialization.
+
+[paragraph:24]
+A data and automation advisory board specified by Treasury Board of Canada Secretariat.
+
+[paragraph:25]
+Gender-Based Analysis Plus
+
+[paragraph:26]
+Ensure that the Gender-Based Analysis Plus has been consulted with your department's diversity and inclusion experts and includes:
+
+[paragraph:27]
+An assessment of how the automation project might impact different population groups. This includes consideration of the impacts of the automated decision system and data used in the project, as well as the likely impact of the final decision. Where possible, cite the data used to assess the impacts. It is recommended that the data be gender-disaggregated and include other intersecting identity factors such as age, disability and race. If the data is unavailable, identify where the data gaps exist
+
+[paragraph:28]
+Details of planned or existing measures to address risks identified through the Gender-based Analysis Plus or other assessments
+
+[paragraph:29]
+Training
+
+[paragraph:30]
+Role-based training on how to appropriately use and explain the functionalities of the automated decision system, at a high level.
+
+[paragraph:31]
+Ensuring human involvement
+
+[paragraph:32]
+The system may make decisions and assessments without direct human involvement.
+
+[paragraph:33]
+Humans are to be involved in system quality assurance and can intervene in the making of
+
+[paragraph:34]
+decisions by the system where appropriate.
+
+[paragraph:35]
+Approval for the system to operate
+
+[paragraph:36]
+Assistant deputy minister responsible for the program.
+
+[paragraph:37]
+Other requirements
+
+[paragraph:38]
+The Directive on Automated Decision-Making also includes other requirements that must be met for all impact levels.
+
+[paragraph:39]
+Link to the Directive on Automated Decision-Making
+
+[paragraph:40]
+Contact your institution's ATIP office to discuss the requirement for a Privacy Impact
+
+[paragraph:41]
+Assessment as per the Directive on Privacy Impact Assessment.
+
+[paragraph:42]
+Section 3: Questions and Answers
+
+[paragraph:43]
+SECTION 3.1: PROJECT DETAILS 
+
+[paragraph:44]
+1. Published AIA version number
+
+[paragraph:45]
+1
+
+[paragraph:46]
+2. Name of Respondent
+
+[paragraph:47]
+Allan MacDonald
+
+[paragraph:48]
+3. Job Title
+
+[paragraph:49]
+Technical Advisor
+
+[paragraph:50]
+4. Name of ADM responsible for the program using the automated decision system
+
+[paragraph:51]
+Annie Champagne
+
+[paragraph:52]
+5. Department
+
+[paragraph:53]
+Public Works and Government Services (Department of)
+
+[paragraph:54]
+6. Branch
+
+[paragraph:55]
+PSPC - Human Capital Management Pay Administration Branch
+
+[paragraph:56]
+7. Teams consulted on completion of the Algorithmic Impact Assessment
+
+[paragraph:57]
+System Developers (Team Dayforce and PSPC), AI Business Innovation, and AI Governance.
+
+[paragraph:58]
+8. Project Title
+
+[paragraph:59]
+Compensation Virtual Assistant (CVA)
+
+[paragraph:60]
+9. Project ID from IT Plan
+
+[paragraph:61]
+Artificial Intelligence Virtual Assistant (AIVA) Project Initiative
+
+[paragraph:62]
+10. Service ID
+
+[paragraph:63]
+OMIS00034055
+
+[paragraph:64]
+11. Departmental Program (from Departmental Results Framework)
+
+[paragraph:65]
+HCM Pay Administration Branch
+
+[paragraph:66]
+12. Project Phase
+
+[paragraph:67]
+Implementation
+
+[paragraph:68]
+13. Provide a project description:
+
+[paragraph:69]
+The Compensation Virtual Assistant (CVA) is a search tool that supports Compensation Advisors in assisting them with pay cases. It validates inquiries against approved policies and generates clear, structured summaries including links to the original document. This reduces the time required to review and resolve pay cases and minimizes the need for manual searches through multiple documents such as Collective Bargaining Agreements, Terms & Conditions, Directives and Pay Rate Implementation Bulletins.
+
+[paragraph:70]
+By minimizing repetitive manual searches across policies and collective agreements, the Compensation Virtual Assistant tool enables Compensation Advisors to focus on complex or sensitive files, improving both the quality and timeliness of case resolution. This initiative aligns with commitments in the Minister of Public Services and Procurement’s Mandate Letter (2021) and the Prime Minister’s Mandate Letter (2025) to enhance pay system performance and strengthen government service delivery.
+
+[paragraph:71]
+Ultimately, the Compensation Virtual Assistant improves the pay experience for public servants by supporting more efficient, accurate, and consistent case handling, thereby reinforcing confidence in the pay system across the Government of Canada. 
+
+[paragraph:72]
+SECTION 3.2: Impact Questions and Answers
+
+[paragraph:73]
+1. What is motivating your team to introduce automation into this decision-making process? (Check all that apply)
+
+[paragraph:74]
+Improve overall quality of decisions.
+
+[paragraph:75]
+Use innovative approaches.
+
+[paragraph:76]
+Perform tasks that humans could not accomplish in a reasonable period of time.
+
+[paragraph:77]
+2 What are the client needs the system will address? Describe how client needs have been identified.
+
+[paragraph:78]
+Phoenix has resulted in hundreds of thousands of cases in which public servants were either overpaid or underpaid, creating a significant and sustained workload for Compensation Advisors. Despite their intensive efforts, timely resolution remains challenging due to the complexity of federal pay policies and the volume of information they must navigate.
+
+[paragraph:79]
+The Compensation Virtual Assistant helps address these challenges by providing Compensation Advisors with accurate answers based on approved policies and by generating clear, structured summaries that include links to the original source documents. This reduces the time required to research, review, and resolve pay cases, minimizing the need for manual searches across multiple documents such as collective agreements, terms and conditions of employment, directives, and pay rate implementation bulletins.
+
+[paragraph:80]
+By reducing repetitive, time-consuming searches, the Compensation Virtual Assistant enables Compensation Advisors to focus their efforts on the most complex and sensitive files, improving both the quality and speed of case resolution. The tool will continue to improve over time as Compensation Advisors provide feedback on their user experience.
+
+[paragraph:81]
+3. Describe any positive impacts on clients and Canadian society that the system is expected to have.
+
+[paragraph:82]
+The Compensation Virtual Assistant  tool directly supports commitments outlined in the Minister of Public Services and Procurement’s Mandate Letter (2021) to resolve Phoenix-related pay issues, as well as the Prime Minister’s Mandate Letter (2025) to improve government efficiency and reduce operational costs. By equipping Compensation Advisors with the Compensation Virtual Assistant, it will help the compensation community resolve long-standing backlog items affecting thousands of public servants.
+
+[paragraph:83]
+Overall, the Compensation Virtual Assistant will generate operational efficiencies and cost reductions by minimizing redundant manual searching, enabling Compensation Advisors to focus their expertise on higher-complexity cases and better serving Canadians.
+
+[paragraph:84]
+4. How effective will the system likely be in meeting client needs?
+
+[paragraph:85]
+Very effective [ Points: +0]
+
+[paragraph:86]
+5. Describe why effectiveness is as selected.
+
+[paragraph:87]
+The Compensation Virtual Assistant supports Compensation Advisors by providing information derived from approved policies and generating clear, structured summaries in response to their inquiries. These summaries streamline the information gathering process and significantly reduce the need for manual searches across multiple policy documents and collective agreements.
+
+[paragraph:88]
+By minimizing repetitive look-ups and improving the accuracy and consistency of retrieved information, the Compensation Virtual Assistant enables Compensation Advisors to devote greater attention to complex or sensitive cases requiring professional judgment. This contributes to more timely, consistent case resolution and aligns with commitments outlined in the commitments of the mandate letters.
+
+[paragraph:89]
+Overall, the Compensation Virtual Assistant improves the efficiency, accuracy, and consistency of information retrieval, thereby strengthening compensation operations and reinforcing confidence in the Government of Canada’s pay systems.
+
+[paragraph:90]
+6. Describe how you will ensure that the system is confined to addressing the client needs identified.
+
+[paragraph:91]
+To ensure that Compensation Virtual Assistant remains focused solely on addressing the client needs identified above, the Compensation Virtual Assistant team will have a structured, governance-driven approach that ties the Compensation Virtual Assistant's capabilities directly to validated client needs and prevents scope drift. These include:
+
+[paragraph:92]
+Scope & Requirements Control: Maintain a single source of truth by using approved Business Requirements Documents and Functional Design Documents, and ensure every feature is mapped to an approved requirement through a Requirements Traceability Matrix. All changes undergo assessment via the initiative governance.
+
+[paragraph:93]
+Human Oversight: Compensation Advisors are embedded throughout development to co-design requirements and validation, with all features passing user acceptance testing. The Compensation Virtual Assistant only provides information against approved policies and generating clear, structured summaries in response to their inquiries, while Compensation Advisors retain full decision-making authority over pay transactions.
+
+[paragraph:94]
+Policy, Privacy and Security Compliance:  The Compensation Virtual Assistant uses only relevant and authorized documents, relying exclusively on publicly available, authoritative information. All rules and recommendations are validated against approved Standard Operating Procedures, job aids, directives, collective agreements, and other publicly accessible policy documents. 
+
+[paragraph:95]
+Monitoring and Evaluation: Regular audits and performance reviews will be conducted to ensure the Compensation Virtual Assistant continues to operate within its intended scope and delivers value aligned with client needs.
+
+[paragraph:96]
+Stakeholder Engagement: Ongoing consultation and testing with Compensation Advisors and the Pay Centre leadership ensures that system enhancements remain aligned with operational priorities and do not introduce unintended functionality.
+
+[paragraph:97]
+These measures collectively ensure that the Compensation Virtual Assistant remains a targeted solution to help Compensation Advisors improve payroll processing efficiency, accuracy, and timeliness, without expanding beyond its intended purpose.
+
+[paragraph:98]
+7. Describe any trade-offs between client interests and program objectives that you have considered during the design of the project.
+
+[paragraph:99]
+We carefully analyzed the trade-offs between the needs of Compensation Advisors and broader program objectives through in-depth workshops with subject matter experts. Recognizing that speed, accuracy, and quality are critical, we are committed to optimizing all three.
+
+[paragraph:100]
+To achieve this balance, the Compensation Virtual Assistant supports Compensation Advisors by providing information derived from approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:101]
+Compensation Advisors will retain decision-making authority and necessary control over key processes, while benefiting from the information that the Compensation Virtual Assistant provides and to support more efficient case closure.
+
+[paragraph:102]
+Our goal is to expedite case resolution, improve service standards, and ensure fair and accurate compensation, all while maintaining transparency and upholding the highest standards of quality. By thoughtfully navigating these trade-offs, we aim to deliver a system that effectively supports both dedicated Compensation Advisors and the public servants whose pay cases they manage.
+
+[paragraph:103]
+8. Describes any improvements, benefits, or advantages your department expects from using an automated system.
+
+[paragraph:104]
+The implementation of the Compensation Virtual Assistant is expected to bring several key improvements and benefits to Public Services and Procurement Canada:
+
+[paragraph:105]
+Increased Efficiency: The Compensation Virtual Assistant increases efficiency by providing information derived from approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:106]
+Improved Accuracy: A centralized location for Compensation Advisors inquiries minimizes human error in the decision-making processes, leading to more reliable outcomes and fewer corrections or rework.
+
+[paragraph:107]
+Faster Resolution of Pay Issues: The Compensation Virtual Assistant’s ability to streamline information gathering (i.e. Standard Operating Procedures, job aids, directives, collective agreements, and other publicly accessible policy documents) directly supports the timely resolution of outstanding pay issues for public servants, which is a critical operational priority.
+
+[paragraph:108]
+Enhanced Client Service: With faster and more accurate information, it leads to greater satisfaction and trust in the system.
+
+[paragraph:109]
+9. What are your current program indicators, service standards or performance targets?
+
+[paragraph:110]
+The Compensation Virtual Assistant project is closely aligned with the Pay Centre’s strategic objective of achieving a steady state of operations. This steady state is defined by two key performance targets:
+
+[paragraph:111]
+Processing 95% of transactions within established service standards.
+
+[paragraph:112]
+Pay Centre service standards - Canada.ca
+
+[paragraph:113]
+Eliminating transactions that are older than one year.
+
+[paragraph:114]
+10. What is your current performance level against these indicators, standards or targets?
+
+[paragraph:115]
+The Public Service Pay Centre Dashboard is updated monthly to show the performance indicators: Public Service Pay Centre dashboard - Canada.ca
+
+[paragraph:116]
+11. How do you expect the system will change performance against your program indicators, service standards or performance targets?
+
+[paragraph:117]
+The system reduces the manual effort required to search for information and provides accurate, policy aligned responses. This enables faster and more consistent resolution of pay issues for public servants. Overall, these improvements are expected to improve service delivery timeframes and increase client satisfaction. 
+
+[paragraph:118]
+12. Have alternative non-automated processes been considered?
+
+[paragraph:119]
+Yes [ Points: +0]
+
+[paragraph:120]
+13. If non-automated processes were considered, why was automation identified as the preferred option?
+
+[paragraph:121]
+Non-automated processes were assessed; however, they are no longer sufficient to meet operational demands. The volume and complexity of pay related inquiries require Compensation Advisors to consult multiple policy documents, collective agreements, and directives, making manual information retrieval time consuming and inconsistent. Therefore, the Compensation Virtual Assistant was selected as the preferred option because it provides faster, more accurate access to publicly available policy information, reduces repetitive search tasks, and supports more consistent interpretation of authoritative sources. This allows Compensation Advisors to focus their expertise on complex files while improving overall efficiency and service quality. 
+
+[paragraph:122]
+14. What would be the consequence of not deploying the system?
+
+[paragraph:123]
+Service cannot be delivered in a timely or efficient manner
+
+[paragraph:124]
+Service costs are too high
+
+[paragraph:125]
+Service quality is not as high
+
+[paragraph:126]
+Service delivery cannot achieve performance targets
+
+[paragraph:127]
+15. Is the project within an area of intense public scrutiny (for example, because of privacy concerns) and/or frequent litigation?
+
+[paragraph:128]
+Yes [ Points: +3]
+
+[paragraph:129]
+16. Does the line of business serve equity denied groups?
+
+[paragraph:130]
+No [ Points: +0]
+
+[paragraph:131]
+17. Are there any population groups that the automated decision system should not be applied to?
+
+[paragraph:132]
+No [ Points: +0]
+
+[paragraph:133]
+18. Has the system been assessed to understand whether it would create or exacerbate barrier for persons with disabilities, and are measures in place to address any identified issues?
+
+[paragraph:134]
+Assessment has been conducted, barriers were identified, and measures are in place or planned to remove or prevent them. [ Points: +0]
+
+[paragraph:135]
+19. If barriers for persons with disabilities were identified, describe the barriers and any planned or existing measures to identify, remove, and/or prevent them.
+
+[paragraph:136]
+We collaborated early with the Government of Canada Accessibility team, who identified that some references used to answer Compensation Advisors’ questions were provided in PDF format. Because not all PDFs are accessible, these references were replaced with accessible online versions of the Collective Bargaining Agreements, Terms & Conditions, Directives and Pay Rate Implementation Bulletins.
+
+[paragraph:137]
+20. Could the automated decision-system be at heightened risk of being an exploitation target for malicious actors (for example, fraud for financial gain)?
+
+[paragraph:138]
+No [ Points: +0]
+
+[paragraph:139]
+21. Have potential issues or harms with the existing service delivery approach been raised by clients or their representatives, the media, audits or parliamentary committees?
+
+[paragraph:140]
+Yes [ Points: +1 ]
+
+[paragraph:141]
+22. Indicate the issue or harm, the group that raised them, and how these have been addressed.
+
+[paragraph:142]
+The Compensation Virtual Assistant is designed to enhance efficiency in pay case intake and support efforts to address the longstanding backlog within the Phoenix pay system. With a significant number of cases still unresolved, including many over a year old, the tool assists Compensation Advisors by retrieving information from approved policies and generating clear, structured summaries in response to their inquiries. This improves the consistency and speed of information access, enabling Advisors to focus on resolving complex cases more effectively.
+
+[paragraph:143]
+23. Have you submitted a concept case to TBS and presenting the project to the Government of Canada Enterprise Architecture Review Board?
+
+[paragraph:144]
+Yes [ Points: +0]
+
+[paragraph:145]
+24. Will you require new policy or legal authority for this project?
+
+[paragraph:146]
+No [ Points: +0]
+
+[paragraph:147]
+25. Indicate why you have chosen the response.
+
+[paragraph:148]
+No new policy or legal authority is required for the implementation of the Compensation Virtual Assistant. The tool operates within the existing authorities set out in the Department of Public Works and Government Services Act, which empowers Public Services and Procurement Canada staff to administer the disbursement of pay to federal employees (section 12) and to manage employee benefit, superannuation, and pension plans (section 13).
+
+[paragraph:149]
+The Compensation Virtual Assistant operates entirely within an existing framework and processes for pay case management. It does not create new decision-making authority or alter client rights. Instead, the tool serves as a support mechanism for Compensation Advisors by generating clear, structured summaries in response to their inquiries.  All final decisions remain under current policies and are subject to full human oversight.
+
+[paragraph:150]
+26. Check which of the following capabilities apply to your system.
+
+[paragraph:151]
+Text and speech analysis: Analyzing large data sets to recognize, process, and categorize text, speech and voice, and make recommendations based on the categorization
+
+[paragraph:152]
+Content generation: Analyzing large data sets to categorize, process, triage, personalize, and serve specific content for specific contexts
+
+[paragraph:153]
+27. Who developed the system?
+
+[paragraph:154]
+A non-government third party
+
+[paragraph:155]
+28. Specify
+
+[paragraph:156]
+This system is jointly developed by internal Public Services and Procurement Canada developers in collaboration with an external vendor.
+
+[paragraph:157]
+29. Who configured the system? 
+
+[paragraph:158]
+A non-government third party
+
+[paragraph:159]
+30. Specify
+
+[paragraph:160]
+This system is jointly developed by internal Public Services and Procurement Canada developers in collaboration with an external vendor.
+
+[paragraph:161]
+31. Is the system:
+
+[paragraph:162]
+Custom built [ Points: +1]
+
+[paragraph:163]
+32. Have you assigned accountability in your institution for the design, development, and maintenance, of the system?
+
+[paragraph:164]
+Yes [ Points: +0]
+
+[paragraph:165]
+33. Is there a group in your institution responsible for identifying and implementing opportunities for improvement?
+
+[paragraph:166]
+Yes [ Points: +0]
+
+[paragraph:167]
+34. Does your system conform with the appropriate clauses of standard CAN/ASC EN 301 549:2024, Accessibility requirements for Information and Communication Technology (ICT) products and services?
+
+[paragraph:168]
+Yes [ Points: +0]
+
+[paragraph:169]
+35. Is a non-automated alternative planned and available in the event the automated decision system was unavailable for an extended period of time?
+
+[paragraph:170]
+Yes [ Points: +0]
+
+[paragraph:171]
+36. Is there a process in place to grant, monitor, and revoke access permission to the system?
+
+[paragraph:172]
+Yes [ Points: +0]
+
+[paragraph:173]
+37. The impacts that the development, operation, and maintenance of the system could have on the ongoing sustainability of an environmental ecosystem, may be:
+
+[paragraph:174]
+Little to no Impact 
+
+[paragraph:175]
+38. Describe why the impacts resulting from the system's development, operations and maintenance are as selected.
+
+[paragraph:176]
+The energy required to operate the Compensation Virtual Assistant is offset by the efficiency gains achieved through automating routine manual tasks. By significantly reducing the time and effort Compensation Advisors spend searching for information, the system can lower overall operational energy consumption compared with traditional manual processes. Furthermore, because the user group is very small, limited to Compensation Advisors with clearly defined use cases, the volume of queries will remain far lower than what is seen with broadly deployed, general purpose large language models. This smaller, more targeted user base further contributes to reduced system load and energy demand.
+
+[paragraph:177]
+39. The algorithm used will be a (trade) secret?
+
+[paragraph:178]
+No [ Points: +0]
+
+[paragraph:179]
+40. The algorithmic process will be difficult to interpret or to explain?
+
+[paragraph:180]
+No [ Points: +0]
+
+[paragraph:181]
+41. Is the algorithm (Check all that apply):
+
+[paragraph:182]
+Based on patterns in data identified by the AI model (for example, neural network, deep learning) [ Points: +1]
+
+[paragraph:183]
+42. If the automated decision-system is model based, is the model inference (select all that apply): 
+
+[paragraph:184]
+Probabilistic (infer several models to explain data) [ Points: +1]
+
+[paragraph:185]
+43. Is the model:
+
+[paragraph:186]
+Generative (for example, linear discriminant analysis, naïve Bayes)
+
+[paragraph:187]
+44. Describe the model being used.
+
+[paragraph:188]
+The Compensation Virtual Assistant supports Compensation Advisors by referencing approved policies and providing clear, structured summaries in response to their inquiries through the use of a Retrieval-Augmented Generation model. Retrieval-Augmented Generation is an approach in which a large language model retrieves relevant external documents and uses them to generate responses, enabling it to incorporate up to date and domain specific information that may not be included in its original training data.
+
+[paragraph:189]
+All final decisions rest with the Compensation Advisor, ensuring human oversight, accountability, and continued compliance with established payroll policies and Government of Canada Artificial Intelligence Directives.
+
+[paragraph:190]
+45. Explain why you chose the model.
+
+[paragraph:191]
+The Compensation Virtual Assistant is classified as a generative model because it produces new, tailored text outputs for each user inquiry. Rather than selecting from predefined responses, the system generates clear, structured summaries based on approved Government of Canada policy documents. This behaviour aligns with the definition of a generative model, which creates new content in response to user input.
+
+[paragraph:192]
+46. Will the algorithm continue to learn and evolve as it is used?
+
+[paragraph:193]
+No [ Points: +0]
+
+[paragraph:194]
+47. Does the algorithm consider protected characteristics to make its decisions or recommendations?
+
+[paragraph:195]
+No [ Points: +0]
+
+[paragraph:196]
+48. Have you evaluated whether variables that the system bases its decisions or recommendations on could be proxies for protected characteristics?
+
+[paragraph:197]
+No [ Points: +2
+
+[paragraph:198]
+49. Describe why you have not evaluated whether variables could be proxies for protected characteristics.
+
+[paragraph:199]
+We have not evaluated whether variables could serve as proxies for protected characteristics because the Compensation Virtual Assistant does not make decisions or determine outcomes. 
+
+[paragraph:200]
+The Compensation Virtual Assistant is solely designed to support Compensation Advisors by providing information against approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:201]
+50. Describe the administrative decision(s) that is being supported or made by the algorithm.
+
+[paragraph:202]
+Decisions will not be automated. The Compensation Virtual Assistant only supports Compensation Advisors by providing information against approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:203]
+51. Does the decision pertain to any of the categories below (check all that apply). Note that the examples in brackets are not exhaustive.
+
+[paragraph:204]
+Economic interests (grants and contributions, tax benefits, debt collection) 
+
+[paragraph:205]
+[ Points: +1] 
+
+[paragraph:206]
+Other
+
+[paragraph:207]
+52. Describe
+
+[paragraph:208]
+Payroll processing for the Government of Canada Public Service Pay Centre
+
+[paragraph:209]
+53. Which of the following best describes the type of automation you are planning?
+
+[paragraph:210]
+Partial automation (the system will contribute to administrative decision-making by supporting an officer with assessments, recommendations, intermediate decisions, or other outputs) [ Points: +2]
+
+[paragraph:211]
+54. Describe the role of the system in the decision-making process.
+
+[paragraph:212]
+The Compensation Virtual Assistant does not make decisions. It only supports Compensation Advisors by providing information against approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:213]
+55. Will the system be making decisions or assessments that require judgment or discretion?
+
+[paragraph:214]
+No [ Points: +0]
+
+[paragraph:215]
+56. Describe.
+
+[paragraph:216]
+The Compensation Virtual Assistant does not make decisions that requires judgment or discretion.  It supports Compensation Advisors by providing information against approved policies and generating clear, structured summaries in response to their inquiries.
+
+[paragraph:217]
+57. Will this project have major impacts on staff, either in terms of their numbers or their roles?
+
+[paragraph:218]
+No [ Points: +0]
+
+[paragraph:219]
+58. Describe the criteria used to evaluate client data and the operations applied to process it.
+
+[paragraph:220]
+The Compensation Virtual Assistant does not use or analyze any client data. It relies exclusively on publicly available documents to support Compensation Advisors, reducing the need to manually search through sources such as Collective Bargaining Agreements, Terms and Conditions, Directives, and Pay Rate Implementation Bulletins.
+
+[paragraph:221]
+All search results require contextual understanding, interpretation, and discretion remain the responsibility of Compensation Advisors, who maintain full oversight and authority throughout the process.
+
+[paragraph:222]
+59. Describe the output produced by the system and any relevant information needed to interpret it in the context of the administrative decision.
+
+[paragraph:223]
+The Compensation Virtual Assistant assists Compensation Advisors by validating information derived from approved policies and presenting clear, structured summaries, reducing the time required to review and resolve cases. The output aligns with approved job aids, policies, and procedures from authoritative sources such as Public Services and Procurement Canada and the Treasury Board Secretariat, ensuring information is grounded in established processes.
+
+[paragraph:224]
+Case Advisors must have a solid understanding of compensation policies and operating procedures, enabling them to interpret Compensation Virtual Assistant’s insights within the context of each scenario.
+
+[paragraph:225]
+60. Will the system perform an assessment or other operation that is not currently completed by a human?
+
+[paragraph:226]
+No [ Points: +0]
+
+[paragraph:227]
+61. Is the system used by a different part of the organization than the ones who developed it?
+
+[paragraph:228]
+No [ Points: +0]
+
+[paragraph:229]
+62. Are the impacts resulting from the decision reversible?
+
+[paragraph:230]
+Reversible [ Points: +1]
+
+[paragraph:231]
+63. How long could impacts from the decision last?
+
+[paragraph:232]
+Impacts are most likely to be brief [ Points: +1]
+
+[paragraph:233]
+64. Describe why the impacts resulting from the decision are as selected, including potential risks identified and mitigations in place.
+
+[paragraph:234]
+If the Compensation Virtual Assistant does not return valid, complete, or contextually appropriate information, Compensation Advisors retain full responsibility for verifying accuracy and determining the correct course of action. In such cases, Compensation Advisors can consult the authoritative source documents directly, such as collective agreements, directives, or standard operating procedures, or follow established escalation and review processes. Human oversight remains integral, ensuring that any gaps or inaccuracies in the system’s output are identified, corrected, and addressed through existing operational practices.
+
+[paragraph:235]
+65. The impacts that the decision could have on the rights or freedoms of individuals may be:
+
+[paragraph:236]
+Little to no impact [ Points: +1]
+
+[paragraph:237]
+66. Describe how this impact level was determined. Include which human rights frameworks were assessed, potential risk that were identified and mitigations put in place.
+
+[paragraph:238]
+The enhancement of information gathering using the Compensation Virtual Assistant and production data has little to no impact on the rights or freedoms of individuals, as the system operates within existing frameworks and under continued human oversight.
+
+[paragraph:239]
+67. The impacts that the decision could have on the equality, dignity, privacy, and autonomy of individuals may be:
+
+[paragraph:240]
+Little to no impact [ Points: +1]
+
+[paragraph:241]
+68. Describe why the impacts resulting from the decision are as selected, including potential risks identified and mitigations in place.
+
+[paragraph:242]
+The decision to implement the Compensation Virtual Assistant to help Compensation Advisors find information quickly has little to no impact on the equality, dignity, privacy, or autonomy of individuals. The system operates within existing governance frameworks and does not make final decisions independently. Human Compensation Advisors retain full control over the information that Compensation Virtual Assistant provides, ensuring that individual rights are respected.
+
+[paragraph:243]
+69. The impacts that the decision could have on the health and well-being of individuals may be:
+
+[paragraph:244]
+Little to no impact [ Points: +1]
+
+[paragraph:245]
+70. Describe why the impacts resulting from the decision are as selected, including potential risks identified and mitigations in place.
+
+[paragraph:246]
+By assisting Compensation Advisors to answer questions the system can help alleviate stress and improve efficiency for the Compensation Advisors. This can contribute to better work-life balance and reduce the risk of burnout.
+
+[paragraph:247]
+Additionally, by minimizing errors and delays in payment processing, the system supports financial stability for employees, which is an important factor in overall well-being. If anything, there will only be a positive impact on the health and well-being of individuals.
+
+[paragraph:248]
+71. The impacts that the decision could have on the economic interests of individuals may be:
+
+[paragraph:249]
+Little to no impact [ Points: +1]
+
+[paragraph:250]
+72. Describe why the impacts resulting from the decision are as selected, including potential risks identified and mitigations in place.
+
+[paragraph:251]
+Improving the accuracy and efficiency of pay processing will help ensure employees receive correct payments in a timely manner, reducing the risk of financial hardship caused by delays or errors. A potential risk during implementation is that the Compensation Virtual Assistant could provide inaccurate information. This risk is mitigated by the continued involvement of human Compensation Advisors, who can promptly address discrepancies. Overall, these measures safeguard individuals’ financial interests and support economic stability for employees.
+
+[paragraph:252]
+73. The impacts that the decision could have on the ongoing sustainability of an environmental ecosystem, may be:
+
+[paragraph:253]
+Little to no impact [ Points: +1]
+
+[paragraph:254]
+74. Describe why the impacts resulting from the decision are as selected, including potential risks identified and mitigations in place.
+
+[paragraph:255]
+The Compensation Virtual Assistant operates entirely in a cloud environment, which uses energy to power servers and water for cooling. While this involves some resource consumption, the Compensation Virtual Assistant does not require new physical infrastructure or resource-intensive operations. By assisting Compensation Advisors with enhanced search capabilities and reducing manual searching, the Compensation Virtual Assistant supports sustainability goals through decreased paper usage; lower energy demands tied to manual searching.
+
+[paragraph:256]
+75. Have you assessed system performance for clients with a range of personal and intersectional identity factors (for example, gender, age, race, language, ethnicity, disability) to verify that decisions and outcomes are fair for a diverse group of people, and have the identified disparities been addressed?
+
+[paragraph:257]
+Assessment conducted; performance differences identified and are justified. Downstream impacts have been considered and addressed.
+
+[paragraph:258]
+76. Describe your approach to assessing system performance, the difference in the system performance identified and any measures that have been taken.
+
+[paragraph:259]
+At the outset of the project, we engaged with the Government of Canada Accessibility team, which identified that certain reference materials used to support Compensation Advisors’ inquiries were available only in PDF format. As some PDFs do not meet accessibility requirements, these materials were replaced with fully accessible online versions of the Collective Bargaining Agreements, Terms and Conditions, Directives, and Pay Rate Implementation Bulletins.
+
+[paragraph:260]
+77. Have you tested system performance for clients with a variety of different disabilities?
+
+[paragraph:261]
+Yes [ Points: +0]
+
+[paragraph:262]
+78. Describe any differences in system performance identified and mitigations in place to address them.
+
+[paragraph:263]
+The Compensation Virtual Assistant provides Compensation Advisors with answers to questions in an intuitive format to assist their decision-making; the system itself does not make decisions. Outcomes are continuously monitored during development to ensure fairness and equity. For example, following collaboration with the Government of Canada Accessibility team, we identified that several PDF reference documents were not accessible. These were subsequently replaced with accessible online versions of the Collective Bargaining Agreements, Terms and Conditions, Directives, and Pay Rate Implementation Bulletins.
+
+[paragraph:264]
+79. Are there clients or groups of clients that will experience the most significant negative impacts from the system being used?
+
+[paragraph:265]
+No [ Points: +0]
+
+[paragraph:266]
+80. Describe
+
+[paragraph:267]
+We do not anticipate significant negative impacts for any specific group of clients.
+
+[paragraph:268]
+81. What proportion of clients will the system be applied to?
+
+[paragraph:269]
+76 – 99%
+
+[paragraph:270]
+82. Could not being subject to the use of the tool have a negative impact on an individual or groups of individuals?
+
+[paragraph:271]
+Yes [ Points: +1]
+
+[paragraph:272]
+83. Describe
+
+[paragraph:273]
+There is a potential for individuals to experience negative impacts including delays, reduced quality, or inequitable treatment if a Compensation Advisor assigned to their case is not using the Compensation Virtual Assistant. To mitigate this, we are committed to implementing the Compensation Virtual Assistant in an inclusive manner by ensuring accessibility features, providing training to Compensation Advisors, and monitoring equity of outcomes throughout development and deployment.
+
+[paragraph:274]
+84. The impact of individuals being wrongfully included or overlooked by the system could be:
+
+[paragraph:275]
+Little to no impact [ Points: +1]
+
+[paragraph:276]
+85. Describe why the impact of being wrongfully included or overlooked by the system is as selected.
+
+[paragraph:277]
+The impact is assessed as “little to no impact” because the Compensation Virtual Assistant is designed to support, not replace, human critical decision-making processes.
+
+[paragraph:278]
+The system does not make final determinations that would directly affect an individual’s pay or access to essential services without human oversight.
+
+[paragraph:279]
+These mitigations significantly reduce the likelihood and severity of any negative consequences, justifying the lower impact rating.
+
+[paragraph:280]
+86. Will the system use personal information as input data?
+
+[paragraph:281]
+No [ Points: +0]
+
+[paragraph:282]
+87. Is the training and testing data for the system representative of the clients being served?
+
+[paragraph:283]
+Yes [ Points: +0]
+
+[paragraph:284]
+88. Describe how you have assessed that data was representative.
+
+[paragraph:285]
+The Compensation Virtual Assistant supports Compensation Advisors by answering their questions using approved policies and generating clear, structured summaries with links to the original document.  This reduces the time required to review and resolve pay cases and minimizes the need for manual searches through multiple documents.  
+
+[paragraph:286]
+The documents that will be used in production are the same for testing and training; Collective Bargaining Agreements, Terms & Conditions, Directives and Pay Rate Implementation Bulletins.
+
+[paragraph:287]
+89. Are there biases in the training data that could increase the likelihood of discriminatory outcomes or lead to other impacts on human rights?
+
+[paragraph:288]
+No [ Points: +0]
+
+[paragraph:289]
+90. Explain the process taken to confirm that there are no biases in the training data that could increase the likelihood of discriminatory outcomes or other impacts on human rights.
+
+[paragraph:290]
+The Compensation Virtual Assistant is a chatbot designed to provide policy-based answers to Compensation Advisors, not to make decisions. Advisors review all outputs and retain full responsibility for final determinations, ensuring human oversight and reducing the risk of bias. The Virtual Assistant cannot access or use protected characteristics (or any personal information) about clients when generating responses. As a result, client attributes cannot influence the information or guidance it provides to Compensation Advisors.
+
+[paragraph:291]
+91. What is the highest security classification of the input data used by the system? (Select one)
+
+[paragraph:292]
+None [ Points: +0]
+
+[paragraph:293]
+92. Are there measures in place to ensure the accuracy of the personal information used?
+
+[paragraph:294]
+Not Applicable [ Points: +0]
+
+[paragraph:295]
+93. Describe
+
+[paragraph:296]
+The Compensation Virtual Assistant does not use personal information. It uses publicly available information such as; Collective Bargaining Agreements, Terms & Conditions, Directives and Pay Rate Implementation Bulletins.
+
+[paragraph:297]
+94. Who controls the data?
+
+[paragraph:298]
+Federal Government [ Points: +1]
+
+[paragraph:299]
+95. Will the system use data from multiple different sources?
+
+[paragraph:300]
+Yes [ Points: +2]
+
+[paragraph:301]
+96. Will the system require input data from a network-connected device? (such as Internet of Things, sensor)
+
+[paragraph:302]
+No [ Points: +0]
+
+[paragraph:303]
+97. Will the system interface with other IT systems?
+
+[paragraph:304]
+No [ Points: +0]
+
+[paragraph:305]
+98. Who collected the data used for training the system?
+
+[paragraph:306]
+Your institution [ Points: +1]
+
+[paragraph:307]
+99. Who collected the input data used by the system?
+
+[paragraph:308]
+Your institution [ Points: +1]
+
+[paragraph:309]
+100. Describe the input data collected and used by the system, its source, method of collection, and any quality assurance measures in place.
+
+[paragraph:310]
+Compensation Advisors enter their questions into the Compensation Virtual Assistant text input section and retrieves information from approved policies and generates clear, structured summaries with links to the original documents. This process reduces the time required to review and resolve pay cases and minimizes the need for manual searches across multiple documents, including Collective Bargaining Agreements, Terms and Conditions of Employment, directives, and Pay Rate Implementation Bulletins.
+
+[paragraph:311]
+For quality assurance, Compensation Advisors remain responsible for ensuring that all information provided by the Compensation Virtual Assistant is accurate.
+
+[paragraph:312]
+101. Will the system require the analysis of unstructured data to make an assessment, recommendation or decision?
+
+[paragraph:313]
+Yes [ Points: +0]
+
+[paragraph:314]
+102. What types of unstructured data? (Check all that apply)
+
+[paragraph:315]
+Audio and text files
+
+[paragraph:316]
+103. Has there been a decision to exclude certain data?
+
+[paragraph:317]
+Yes [ Points: +0]
+
+[paragraph:318]
+104. Describe why data has been excluded
+
+[paragraph:319]
+The system only uses data that is directly relevant to the Compensation Virtual Assistant’s functionality. The system relies exclusively on publicly available Government of Canada documents, such as Collective Bargaining Agreements, Terms and Conditions of Employment, directives, and Pay Rate Implementation Bulletins, to support Compensation Advisors in answering their questions. No unrelated or extraneous data is used, ensuring the tool remains fully aligned with its intended functionality.
+
+[paragraph:320]
+SECTION 3.3:  Mitigation Questions and Answers
+
+[paragraph:321]
+1. Internal consultees or partners (federal institutions, including the federal public service).
+
+[paragraph:322]
+Yes [ Points: +2]
+
+[paragraph:323]
+2. Which internal consultees or partners will you be engaging?
+
+[paragraph:324]
+Data Governance 
+
+[paragraph:325]
+Legal Services 
+
+[paragraph:326]
+Access to Information and Privacy
+
+[paragraph:327]
+Communications services
+
+[paragraph:328]
+Client Experience / Client Relationship Management
+
+[paragraph:329]
+TBS Office of the Chief Human Resources Officer
+
+[paragraph:330]
+TBS Office of the Chief Information Officer
+
+[paragraph:331]
+Digital Policy
+
+[paragraph:332]
+Accessibility Working Groups
+
+[paragraph:333]
+Other (describe)
+
+[paragraph:334]
+3. Please describe (other from above)
+
+[paragraph:335]
+Human Capital Management - Pay Administration Branch
+
+[paragraph:336]
+Public Services and Procurement Canada Privacy Compliance
+
+[paragraph:337]
+Shared Services Canada
+
+[paragraph:338]
+Human Capital Management - Artificial Intelligence Governance Team
+
+[paragraph:339]
+4. External consultees or partners (groups in other sectors or jurisdictions).
+
+[paragraph:340]
+Yes [ Points: +2]
+
+[paragraph:341]
+5. Which external consultees or partners will you be engaging?
+
+[paragraph:342]
+Bargaining Agents
+
+[paragraph:343]
+Clients or their Representatives
+
+[paragraph:344]
+Other (describe)
+
+[paragraph:345]
+6. Please describe
+
+[paragraph:346]
+We have partnered with an external vendor, to support the development of the Compensation Virtual Assistant tool.
+
+[paragraph:347]
+7. Identify the consultees or partners and indicate the project lifecycle stage (Concept, Design, Data collection and processing, Building or adapting the model, Testing, Deployment, Production, Monitoring, Decommission) in which the engagement will take place.
+
+[paragraph:348]
+We are in consultations with:
+
+[paragraph:349]
+Public Services and Procurement Canada Compensation Advisors
+
+[paragraph:350]
+Public Services and Procurement Canada Cloud Engineering Team
+
+[paragraph:351]
+Vendor Cloud Engineering Team
+
+[paragraph:352]
+Public Services and Procurement Canada Security
+
+[paragraph:353]
+Public Services and Procurement Canada Privacy
+
+[paragraph:354]
+Shard Services Canada Cloud Engineering Team
+
+[paragraph:355]
+Public Services and Procurement Canada accessibility
+
+[paragraph:356]
+Public Services and Procurement Canada SecOps team for Vulnerability Assessment Scan
+
+[paragraph:357]
+8. Will you consult with the clients that will be most impacted by the system?
+
+[paragraph:358]
+Yes [ Points: +3]
+
+[paragraph:359]
+9. Will you consult with clients or communities that will be adversely impacted by the system?
+
+[paragraph:360]
+Yes [ Points: +3]
+
+[paragraph:361]
+10. Have consultees or partners raised any significant concerns about the system in the following areas:
+
+[paragraph:362]
+Accessibility
+
+[paragraph:363]
+Accuracy
+
+[paragraph:364]
+11.Describe how the identified concerns have been assessed and managed
+
+[paragraph:365]
+Accessibility: We collaborated early with the Government of Canada Accessibility team, who identified that some references used to answer Compensation Advisors’ questions were provided in PDF format. Because not all PDFs are accessible, these references were replaced with accessible online versions of the Collective Bargaining Agreements, Terms & Conditions, Directives and Pay Rate Implementation Bulletins.
+
+[paragraph:366]
+Accuracy: Accuracy concerns center on keeping system information current and reliable. The mitigation strategy includes scheduled verification, clear update protocols, and monitoring mechanisms to ensure timely updates and detect discrepancies. These measures will maintain a Compensation Virtual Assistant’s output integrity once the system is in production. 
+
+[paragraph:367]
+12. Explain how you documented, analyzed and addressed the feedback received. 
+
+[paragraph:368]
+We are collaborating with all relevant stakeholders to ensure that the Compensation Virtual Assistant tools update effectively, addresses key concerns related to accessibility, security, and the needs of compensation advisors.
+
+[paragraph:369]
+The project uses a cloud-based suite of integrated development tools to centrally document and track all aspects of our project work. Feedback summaries, key decisions, supporting document links in Government of Canada document management system, and action plans are recorded directly within the tool, ensuring a transparent and traceable history of discussions and outcomes. This approach provides a single source of truth for the team, improves collaboration, and supports consistent follow up on tasks and commitments.
+
+[paragraph:370]
+13. Do you have documented processes in place to test datasets against biases, discrimination, and other unexpected outcomes? This could include experience in applying frameworks, methods, guidelines or other assessment tools.
+
+[paragraph:371]
+Yes [ Points: +3]
+
+[paragraph:372]
+14. Is the documented process publicly available?
+
+[paragraph:373]
+No [ Points: +0]
+
+[paragraph:374]
+15. Have you developed a process to document how data quality issues were resolved during the design process?
+
+[paragraph:375]
+Yes [ Points: +1]
+
+[paragraph:376]
+16. Have you been making the process publicly available?
+
+[paragraph:377]
+No [ Points: +0]
+
+[paragraph:378]
+17. Have you undertaken a Gender Based Analysis Plus (GBA Plus) of the data?
+
+[paragraph:379]
+Yes [ Points: +2]
+
+[paragraph:380]
+18. Are the GBA Plus findings publicly available?
+
+[paragraph:381]
+No [ Points: -1]
+
+[paragraph:382]
+19. Summarize the findings or provide a link if publicly available 
+
+[paragraph:383]
+The Gender-Based Analysis Plus was completed in January 2024. To strengthen equity and inclusivity in future assessments, upcoming surveys will incorporate optional demographic questions, engage participants with diverse professional experience, and ensure bilingual feedback collection.
+
+[paragraph:384]
+Planned next steps include:
+
+[paragraph:385]
+Initiating the collection of segmented feedback immediately;
+
+[paragraph:386]
+Expanding participation in January 2025 to capture a broader range of perspectives;
+
+[paragraph:387]
+Establishing a continuous monitoring framework to uphold accessibility and inclusivity throughout the system’s lifecycle.
+
+[paragraph:388]
+20. Do you have a documented process to manage the risk that low quality, outdated or unreliable data is used to make an automated decision?
+
+[paragraph:389]
+Yes [ Points: +2]
+
+[paragraph:390]
+21. Is the process publicly available?
+
+[paragraph:391]
+No [ Points: +0]
+
+[paragraph:392]
+22. Will the data used for this system be posted on the Open Government Portal?
+
+[paragraph:393]
+No [ Points: +0]
+
+[paragraph:394]
+23. Does the audit trail provide information to trace the chain of legislative authority for the decision and key decision points?
+
+[paragraph:395]
+Yes [ Points: +1]
+
+[paragraph:396]
+24. Are all key decision points in the automated system's logic be linked to the relevant legislation, policy or procedure?
+
+[paragraph:397]
+Yes [ Points: +1]
+
+[paragraph:398]
+25. Does the audit trail capture all the recommendations or decisions made by the system?
+
+[paragraph:399]
+Yes [ Points: +2]
+
+[paragraph:400]
+26. Are all key decision points identifiable in the audit trail?
+
+[paragraph:401]
+Yes [ Points: +2]
+
+[paragraph:402]
+27. Is there a process in place to log the instances when overrides were performed?
+
+[paragraph:403]
+Yes [ Points: +2]
+
+[paragraph:404]
+28. Is there an up-to-date log of the changes made to the model and the system?
+
+[paragraph:405]
+Yes [ Points: +2]
+
+[paragraph:406]
+29. Does the audit trail capture information that can be used to help generate an explanation of the decision where required?
+
+[paragraph:407]
+Yes [ Points: +1]
+
+[paragraph:408]
+30. Is the system able to produce reasons for its decisions or recommendations when required?
+
+[paragraph:409]
+Yes [ Points: +2]
+
+[paragraph:410]
+31. Does the audit trail identify precisely which version of the system was used for each decision it supports?
+
+[paragraph:411]
+Yes [ Points: +2]
+
+[paragraph:412]
+32. Does the audit trail show who the authorized decision-maker is?
+
+[paragraph:413]
+Yes [ Points: +1]
+
+[paragraph:414]
+33. Is there a mechanism to capture feedback by users of the system?
+
+[paragraph:415]
+Yes [ Points: +2] 
+
+[paragraph:416]
+34. Describe how user feedback informs updates to the system. 
+
+[paragraph:417]
+A mechanism is in place to capture user feedback on the system. Compensation Advisors can provide feedback throughout development and production using established internal channels, allowing issues, suggestions, and improvement opportunities to be reported and reviewed. This feedback is actively monitored and used to inform updates, ensuring the system remains accurate, effective, and aligned with operational needs.
+
+[paragraph:418]
+35. Is there be a recourse process planned or established for clients to challenge the decision?
+
+[paragraph:419]
+Yes [ Points: +2] 
+
+[paragraph:420]
+36. Provide information on the recourse process or link to a website where this is described.
+
+[paragraph:421]
+There is no recourse process required for the Compensation Virtual Assistant because it does not make decisions. Existing recourse processes for Compensation Advisors remain unchanged, as all final determinations continue to be made by Compensation Advisors, not by the Compensation Virtual Assistant.
+
+[paragraph:422]
+The Compensation Virtual Assistant only assists Compensation Advisors by retrieving information from approved Government of Canada policies and generating clear, structured summaries.
+
+[paragraph:423]
+All administrative decisions, including the interpretation of policies, assessments, and final pay determinations remain entirely under human oversight.
+
+[paragraph:424]
+A meaningful explanation of how the system works, including its purpose, limitations, and how it supports Compensation Advisors, is published and available to clients as required under the Directive on Automated Decision-Making.
+
+[paragraph:425]
+37. Does the audit trail include change control processes to record modifications to the system's operation or performance?
+
+[paragraph:426]
+Yes [ Points: +2]
+
+[paragraph:427]
+38. Does the system base its decision or recommendation on all of the information provided by the client?
+
+[paragraph:428]
+Not applicable [ Points: +0]
+
+[paragraph:429]
+39. Have you undertaken mitigations in algorithm development and model testing to address bias and discrimination?
+
+[paragraph:430]
+No [ Points: +0]
+
+[paragraph:431]
+40. Does the system only consider input data and information relevant to the decision?
+
+[paragraph:432]
+Yes [ Points: +2]
+
+[paragraph:433]
+41. Are the system rules directly relevant to the administrative decision?
+
+[paragraph:434]
+Yes [ Points: +2]
+
+[paragraph:435]
+42. Indicate additional procedural fairness protections in place (check all that apply):
+
+[paragraph:436]
+Clear time frame or service standards for timeliness [ Points: +1]
+
+[paragraph:437]
+43. Are there processes in place to ensure impartiality and ethical conduct by the decisionmaker in the use of the system and its outputs?
+
+[paragraph:438]
+Yes [ Points: +2]
+
+[paragraph:439]
+44. Have you undertaken training on appropriate use and awareness of risks associated with automation bias?
+
+[paragraph:440]
+Yes [ Points: +2]
+
+[paragraph:441]
+45. Will your team be regularly retraining the model or reviewing the rules?
+
+[paragraph:442]
+Yes [ Points: +2]
+
+[paragraph:443]
+46. Do you have monitoring processes in place to detect changes in system performance over time?
+
+[paragraph:444]
+Yes [ Points: +2]
+
+[paragraph:445]
+47. Do you have a process in place to update the system based on the monitoring results?
+
+[paragraph:446]
+Yes [ Points: +1]
+
+[paragraph:447]
+48. Describe
+
+[paragraph:448]
+A clear process will be in place to ensure the Compensation Virtual Assistant remains accurate, fair, and aligned with ethical standards. The system will be continuously monitored for performance, bias, and security risks. Identified issues will be addressed through a structured workflow that includes risk assessment, testing, and stakeholder review. All changes will be documented and communicated transparently, and the system will be re-evaluated after updates to confirm effectiveness. This approach demonstrates our commitment to accountability, continuous improvement, and the responsible use of Artificial Intelligence.
+
+[paragraph:449]
+49. If your system uses or creates personal information, will you undertake a privacy impact assessment (PIA), or update an existing one prior to system launch?
+
+[paragraph:450]
+Yes [ Points: +2]
+
+[paragraph:451]
+50. Indicate the following in your answer: Title and scope of the PIA; How the automation project fits into the program; and Date of PIA completion or modification.
+
+[paragraph:452]
+The project team is working closely with a Privacy Compliance Advisor to ensure the Compensation Virtual Assistant meets all applicable privacy requirements. Compensation Virtual Assistant only accesses pay policies, not employee pay data, and no personal or private information is included in the queries submitted to it.
+
+[paragraph:453]
+51. Will you design and build security into your systems from the concept stage of the project?
+
+[paragraph:454]
+Yes [ Points: +2]
+
+[paragraph:455]
+52. Describe
+
+[paragraph:456]
+Security is a top priority for the Compensation Virtual Assistant project. We are collaborating closely with internal and external stakeholders - including the Shared Services Canada Cloud team, Public Services and Procurement Canada’s Data Platform and Services and Security teams, and Vendor - to ensure the system is secure and compliant with all relevant standards. As part of our governance process, a Security Assessment and Authorization will be completed to support the request for an Authorization to Operate that will be presented to Public Services and Procurement Canada Human Capital Management Architecture Review Board and the Government of Canada Enterprise Architectural Review Board.
+
+[paragraph:457]
+53. Have you designed and build privacy into your systems from the concept stage of the project?
+
+[paragraph:458]
+Yes [ Points: +2]
+
+[paragraph:459]
+54. Describe
+
+[paragraph:460]
+Privacy is embedded within the Compensation Virtual Assistant from the concept stage through deployment. Throughout planning, architecture, implementation, and operation, privacy is a key priority.
+
+[paragraph:461]
+The project team is working closely with a Privacy Compliance Advisor to ensure the Compensation Virtual Assistant meets all applicable privacy requirements. The Compensation Virtual Assistant only accesses pay policies, not employee pay data, and no personal or private information is included in the queries submitted to it.
+
+[paragraph:462]
+55. Will information be used within a closed system (no connections to the Internet, Intranet or any other system)?
+
+[paragraph:463]
+ No [ Points: +0]
+
+[paragraph:464]
+56. If the disclosing of personal information is involved, has an agreement or arrangement with appropriate safeguards been established?
+
+[paragraph:465]
+No [ Points: +0 ]
+
+[paragraph:466]
+57. Will you de-identify any personal information used or created by the system at any point in the lifecycle?
+
+[paragraph:467]
+No [ Points: +0 ]

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evidence-excerpt.schema.json",
+  "title": "Verified AIA Dataset Evidence Excerpt Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "excerpt_key",
+    "observation_key",
+    "source_id",
+    "source_url",
+    "source_url_unavailable_reason",
+    "source_location",
+    "evidence_excerpt",
+    "excerpt_context"
+  ],
+  "properties": {
+    "excerpt_key": {
+      "type": "string",
+      "pattern": "^EXT-[0-9]{4,}$"
+    },
+    "observation_key": {
+      "type": "string",
+      "pattern": "^OBS-[0-9]{4,}-[a-z0-9_]+$"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{4,}$"
+    },
+    "source_url": {
+      "type": ["string", "null"],
+      "format": "uri"
+    },
+    "source_url_unavailable_reason": {
+      "type": ["string", "null"]
+    },
+    "source_location": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_excerpt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "excerpt_context": {
+      "type": ["string", "null"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"source_url": {"type": "null"}}},
+      "then": {
+        "properties": {
+          "source_url_unavailable_reason": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  ]
+}

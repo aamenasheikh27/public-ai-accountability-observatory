@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-manifest.schema.json",
+  "title": "Verified AIA Dataset Source Manifest Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id", "filename", "file_format", "raw_sha256", "official_source_id",
+    "official_source_id_unavailable_reason", "department_name", "assessment_title",
+    "official_url", "official_url_unavailable_reason", "publication_date",
+    "update_date", "version_label", "disposition", "disposition_reason",
+    "duplicate_of_source_id", "assessment_key", "notes"
+  ],
+  "properties": {
+    "source_id": {"type": "string", "pattern": "^SRC-[0-9]{4,}$"},
+    "filename": {"type": "string", "minLength": 1},
+    "file_format": {"type": "string", "minLength": 1},
+    "raw_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "official_source_id": {"type": ["string", "null"]},
+    "official_source_id_unavailable_reason": {"type": ["string", "null"]},
+    "department_name": {"type": ["string", "null"]},
+    "assessment_title": {"type": ["string", "null"]},
+    "official_url": {"type": ["string", "null"], "format": "uri"},
+    "official_url_unavailable_reason": {"type": ["string", "null"]},
+    "publication_date": {"type": ["string", "null"], "format": "date"},
+    "update_date": {"type": ["string", "null"], "format": "date"},
+    "version_label": {"type": ["string", "null"]},
+    "disposition": {
+      "enum": ["pending_review", "included", "duplicate_file", "supplement", "summary", "non_assessment", "excluded"]
+    },
+    "disposition_reason": {"type": ["string", "null"]},
+    "duplicate_of_source_id": {"type": ["string", "null"], "pattern": "^SRC-[0-9]{4,}$"},
+    "assessment_key": {"type": ["string", "null"], "pattern": "^AIA-[0-9]{4,}$"},
+    "notes": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"official_url": {"type": "null"}}},
+      "then": {"properties": {"official_url_unavailable_reason": {"type": "string", "minLength": 1}}}
+    },
+    {
+      "if": {"properties": {"official_source_id": {"type": "null"}}},
+      "then": {"properties": {"official_source_id_unavailable_reason": {"type": "string", "minLength": 1}}}
+    },
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "enum": ["duplicate_file", "supplement", "summary", "non_assessment", "excluded"]
+          }
+        }
+      },
+      "then": {"properties": {"disposition_reason": {"type": "string", "minLength": 1}}}
+    }
+  ]
+}

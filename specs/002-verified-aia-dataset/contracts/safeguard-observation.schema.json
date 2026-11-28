@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "safeguard-observation.schema.json",
+  "title": "Verified AIA Dataset Safeguard Observation Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "observation_key",
+    "source_id",
+    "assessment_key",
+    "domain_code",
+    "evidence_status",
+    "evidence_quality",
+    "uncertainty_flag",
+    "uncertainty_note",
+    "is_applicable",
+    "applicability_note",
+    "reviewed_scope",
+    "researcher_notes",
+    "verification_status",
+    "reviewed_by",
+    "reviewed_at"
+  ],
+  "properties": {
+    "observation_key": {
+      "type": "string",
+      "pattern": "^OBS-[0-9]{4,}-[a-z0-9_]+$"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{4,}$"
+    },
+    "assessment_key": {
+      "type": "string",
+      "pattern": "^AIA-[0-9]{4,}$"
+    },
+    "domain_code": {
+      "enum": [
+        "human_oversight",
+        "explanation",
+        "appeal_or_recourse",
+        "bias_or_performance_testing",
+        "monitoring",
+        "privacy_or_data_governance",
+        "consultation",
+        "peer_review"
+      ]
+    },
+    "evidence_status": {
+      "enum": [
+        "documented",
+        "absent",
+        "not_disclosed",
+        "unclear",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "evidence_quality": {
+      "type": ["integer", "null"],
+      "enum": [0, 1, 2, null]
+    },
+    "uncertainty_flag": {
+      "type": "boolean"
+    },
+    "uncertainty_note": {
+      "type": ["string", "null"]
+    },
+    "is_applicable": {
+      "type": "boolean"
+    },
+    "applicability_note": {
+      "type": ["string", "null"]
+    },
+    "reviewed_scope": {
+      "type": ["string", "null"]
+    },
+    "researcher_notes": {
+      "type": ["string", "null"]
+    },
+    "verification_status": {
+      "enum": ["pending", "verified", "needs_revision"]
+    },
+    "reviewed_by": {
+      "type": ["string", "null"]
+    },
+    "reviewed_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "const": "not_applicable"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_quality": {
+            "type": "null"
+          },
+          "is_applicable": {
+            "const": false
+          },
+          "applicability_note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "is_applicable": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "enum": ["absent", "not_disclosed"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_quality": {
+            "const": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "const": "documented"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_quality": {
+            "enum": [1, 2]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "enum": ["unclear", "unknown"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_quality": {
+            "type": "null"
+          },
+          "uncertainty_flag": {
+            "const": true
+          },
+          "uncertainty_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "researcher_notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "const": "not_disclosed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reviewed_scope": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "uncertainty_flag": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "uncertainty_note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verification_status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reviewed_by": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    }
+  ]
+}

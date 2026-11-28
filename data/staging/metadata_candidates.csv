@@ -1,0 +1,14 @@
+source_id,filename,raw_sha256,field_name,candidate_value,source_location,extraction_method,verification_status
+SRC-0002,aia-en-acessible.pdf,552445ef49f2edb31226ad6ec6cc35baa37fafd9bb02552a844698a55ddbe2f5,version_label,0.10.0,page:1,pypdf,pending
+SRC-0003,aia-export-compliance-dashboard-en.pdf,fffa030c1fc19a674f8c093be48991acef5df0e22a6870234a246cc44f598a96,version_label,0.10.0,page:1,pypdf,pending
+SRC-0004,aia_roec_en_revised3.pdf,b95b5b94e54811af1fd271c6ab9e9b6befcb947655809b5bcc31e67267d438c8,version_label,0.10.0,page:1,pypdf,pending
+SRC-0005,algorithmic-impact-assessment-cbsa-assessment-and-revenue-management-carm.pdf,527a76f7c49c33b52940250829d7fe0761c9b78c78968eb0f08d447154593d8d,assessment_title,CBSA Assessment and Revenue Management (CARM) Privacy Impact,page:16,pypdf,pending
+SRC-0005,algorithmic-impact-assessment-cbsa-assessment-and-revenue-management-carm.pdf,527a76f7c49c33b52940250829d7fe0761c9b78c78968eb0f08d447154593d8d,version_label,0.10.0,page:1,pypdf,pending
+SRC-0006,annex-a.-algorithmic-impact-assessment-facial-recognition-system-en.pdf,1ffd39cabb9abaa7a7f50aaf56fd6cb4f8acc61b6111fc494c077d632bbc750e,version_label,0.10.0,page:1,pypdf,pending
+SRC-0007,cbsa-traveller-compliance-indicator-tci-algorithmic-impact-assessment-aia.pdf,35163f6e52a40cafc53a286d2c0561296a1c2e2492427778eba521f9eb0910db,version_label,0.10.0,page:1,pypdf,pending
+SRC-0008,esina-aia_en-2025-09-02.pdf,432f0a562070d8d7d054296602017fcf8ec7287b1fc330d452d889695d555304,version_label,0.10.0,page:1,pypdf,pending
+SRC-0009,establishment-based-risk-assessment-model-for-food-establishments-august2026.pdf,9c493d7c64bf894b37ed7b36f14e65a4e041a378cb9bb65ee5e32db868475390,version_label,1.0.1,page:1,pypdf,pending
+SRC-0010,f01253979-annex-a-aia-on-cuaet-automation-en.pdf,8a9d884be87116657a37d8c5465a50482d3b2ea0430d71a5db0b4ed6448afc23,version_label,0.9.1,page:1,pypdf,pending
+SRC-0011,iaam-aia_en-2025-10-28.pdf,2125e17e22cb0191b79bd386fd496e7895616d7b5d1c4d7d84b7e1e6208e14b3,version_label,0.10.0,page:1,pypdf,pending
+SRC-0012,pact-aia_en.pdf,99ace9992f894d9fec175f25d8d61bcc04ad858d60401a747d4e83339160ed98,version_label,0.10.0,page:1,pypdf,pending
+SRC-0013,prairiescan-aia-oct-2026-en.pdf,8088c9a5c744c02a7543d58d2c15ca51a805403be2cabf60b2542c80ea848c9a,version_label,1.0.1,page:1,pypdf,pending

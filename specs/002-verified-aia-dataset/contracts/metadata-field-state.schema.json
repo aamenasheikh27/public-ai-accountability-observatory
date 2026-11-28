@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "metadata-field-state.schema.json",
+  "title": "Verified AIA Dataset Metadata Field State Row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assessment_key",
+    "field_name",
+    "information_status",
+    "source_id",
+    "source_location",
+    "source_excerpt",
+    "claimed_value",
+    "notes"
+  ],
+  "properties": {
+    "assessment_key": {
+      "type": "string",
+      "pattern": "^AIA-[0-9]{4,}$"
+    },
+    "field_name": {
+      "enum": [
+        "department_name",
+        "system_name",
+        "assessment_title",
+        "system_purpose",
+        "decision_context",
+        "affected_population",
+        "impact_level",
+        "assessment_score",
+        "publication_date",
+        "update_date",
+        "version_label",
+        "personal_data_use",
+        "human_involvement",
+        "human_override_information"
+      ]
+    },
+    "information_status": {
+      "enum": ["documented", "not_disclosed", "unknown", "not_applicable"]
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{4,}$"
+    },
+    "source_location": {
+      "type": ["string", "null"]
+    },
+    "source_excerpt": {
+      "type": ["string", "null"]
+    },
+    "claimed_value": {
+      "type": ["string", "null"]
+    },
+    "notes": {
+      "type": ["string", "null"]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "information_status": {
+            "const": "documented"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-[0-9]{4,}$"
+          },
+          "source_location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_excerpt": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "information_status": {
+            "const": "not_disclosed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-[0-9]{4,}$"
+          },
+          "source_location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_excerpt": {
+            "type": "null"
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "information_status": {
+            "enum": ["unknown", "not_applicable"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

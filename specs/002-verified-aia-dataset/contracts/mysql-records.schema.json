@@ -1,0 +1,492 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mysql-records.schema.json",
+  "title": "Verified AIA Dataset MySQL Import Projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "departments",
+    "ai_systems",
+    "assessments",
+    "safeguard_domains",
+    "safeguard_evidence",
+    "source_files",
+    "assessment_sources",
+    "assessment_context",
+    "metadata_field_states",
+    "evidence_excerpts"
+  ],
+  "properties": {
+    "departments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "department_key",
+          "department_name",
+          "department_short_name",
+          "department_url"
+        ],
+        "properties": {
+          "department_key": {
+            "type": "string",
+            "pattern": "^DEP-[0-9]{4,}$"
+          },
+          "department_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "department_short_name": {
+            "type": ["string", "null"]
+          },
+          "department_url": {
+            "type": ["string", "null"],
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "ai_systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "system_key",
+          "department_key",
+          "system_name",
+          "system_description",
+          "system_type",
+          "is_ai_supported"
+        ],
+        "properties": {
+          "system_key": {
+            "type": "string",
+            "pattern": "^SYS-[0-9]{4,}$"
+          },
+          "department_key": {
+            "type": "string",
+            "pattern": "^DEP-[0-9]{4,}$"
+          },
+          "system_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "system_description": {
+            "type": ["string", "null"]
+          },
+          "system_type": {
+            "type": ["string", "null"]
+          },
+          "is_ai_supported": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessment_key",
+          "system_key",
+          "department_key",
+          "assessment_title",
+          "assessment_url",
+          "publication_date",
+          "update_date",
+          "version_number",
+          "version_label",
+          "version_date",
+          "is_current_version",
+          "supersedes_assessment_key",
+          "impact_level",
+          "assessment_score"
+        ],
+        "properties": {
+          "assessment_key": {
+            "type": "string",
+            "pattern": "^AIA-[0-9]{4,}$"
+          },
+          "system_key": {
+            "type": "string",
+            "pattern": "^SYS-[0-9]{4,}$"
+          },
+          "department_key": {
+            "type": "string",
+            "pattern": "^DEP-[0-9]{4,}$"
+          },
+          "assessment_title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessment_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "publication_date": {
+            "type": ["string", "null"],
+            "format": "date"
+          },
+          "update_date": {
+            "type": ["string", "null"],
+            "format": "date"
+          },
+          "version_number": {
+            "type": ["string", "null"]
+          },
+          "version_label": {
+            "type": ["string", "null"]
+          },
+          "version_date": {
+            "type": ["string", "null"],
+            "format": "date"
+          },
+          "is_current_version": {
+            "type": "boolean"
+          },
+          "supersedes_assessment_key": {
+            "type": ["string", "null"],
+            "pattern": "^AIA-[0-9]{4,}$"
+          },
+          "impact_level": {
+            "enum": ["1", "2", "3", "4", "unknown"]
+          },
+          "assessment_score": {
+            "type": ["number", "null"]
+          }
+        }
+      }
+    },
+    "safeguard_domains": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "domain_code",
+          "domain_name",
+          "domain_definition",
+          "sort_order"
+        ],
+        "properties": {
+          "domain_code": {
+            "enum": [
+              "human_oversight",
+              "explanation",
+              "appeal_or_recourse",
+              "bias_or_performance_testing",
+              "monitoring",
+              "privacy_or_data_governance",
+              "consultation",
+              "peer_review"
+            ]
+          },
+          "domain_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain_definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sort_order": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8
+          }
+        }
+      }
+    },
+    "safeguard_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_key",
+          "source_id",
+          "assessment_key",
+          "domain_code",
+          "evidence_status",
+          "evidence_quality",
+          "uncertainty_flag",
+          "uncertainty_note",
+          "is_applicable",
+          "applicability_note",
+          "evidence_excerpt",
+          "source_url",
+          "source_page_or_section",
+          "researcher_notes",
+          "verification_status",
+          "reviewed_by",
+          "reviewed_at"
+        ],
+        "properties": {
+          "observation_key": {
+            "type": "string",
+            "pattern": "^OBS-[0-9]{4,}-[a-z0-9_]+$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-[0-9]{4,}$"
+          },
+          "assessment_key": {
+            "type": "string",
+            "pattern": "^AIA-[0-9]{4,}$"
+          },
+          "domain_code": {
+            "enum": [
+              "human_oversight",
+              "explanation",
+              "appeal_or_recourse",
+              "bias_or_performance_testing",
+              "monitoring",
+              "privacy_or_data_governance",
+              "consultation",
+              "peer_review"
+            ]
+          },
+          "evidence_status": {
+            "enum": [
+              "documented",
+              "absent",
+              "not_disclosed",
+              "unclear",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "evidence_quality": {
+            "type": ["integer", "null"],
+            "enum": [0, 1, 2, null]
+          },
+          "uncertainty_flag": {
+            "type": "boolean"
+          },
+          "uncertainty_note": {
+            "type": ["string", "null"]
+          },
+          "is_applicable": {
+            "type": "boolean"
+          },
+          "applicability_note": {
+            "type": ["string", "null"]
+          },
+          "evidence_excerpt": {
+            "type": ["string", "null"]
+          },
+          "source_url": {
+            "type": ["string", "null"],
+            "format": "uri"
+          },
+          "source_page_or_section": {
+            "type": ["string", "null"]
+          },
+          "researcher_notes": {
+            "type": ["string", "null"]
+          },
+          "verification_status": {
+            "const": "verified"
+          },
+          "reviewed_by": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "enum": ["absent", "not_disclosed"]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_quality": {
+                  "const": 0
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "documented"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_quality": {
+                  "enum": [1, 2]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "enum": ["unclear", "unknown", "not_applicable"]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_quality": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "enum": ["unclear", "unknown"]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "uncertainty_flag": {
+                  "const": true
+                },
+                "uncertainty_note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "not_applicable"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "is_applicable": {
+                  "const": false
+                },
+                "applicability_note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "is_applicable": {
+                  "const": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "source_files": {
+      "type": "array",
+      "items": {
+        "$ref": "source-manifest.schema.json"
+      }
+    },
+    "assessment_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessment_key",
+          "source_id",
+          "relationship",
+          "is_primary_source"
+        ],
+        "properties": {
+          "assessment_key": {
+            "type": "string",
+            "pattern": "^AIA-[0-9]{4,}$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-[0-9]{4,}$"
+          },
+          "relationship": {
+            "enum": ["primary_assessment", "duplicate_download", "supplement", "summary"]
+          },
+          "is_primary_source": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "assessment_context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessment_key",
+          "system_purpose",
+          "decision_context",
+          "affected_population",
+          "personal_data_use",
+          "human_involvement",
+          "human_override_information"
+        ],
+        "properties": {
+          "assessment_key": {
+            "type": "string",
+            "pattern": "^AIA-[0-9]{4,}$"
+          },
+          "system_purpose": {
+            "type": ["string", "null"]
+          },
+          "decision_context": {
+            "type": ["string", "null"]
+          },
+          "affected_population": {
+            "type": ["string", "null"]
+          },
+          "personal_data_use": {
+            "type": ["string", "null"]
+          },
+          "human_involvement": {
+            "type": ["string", "null"]
+          },
+          "human_override_information": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "metadata_field_states": {
+      "type": "array",
+      "items": {
+        "$ref": "metadata-field-state.schema.json"
+      }
+    },
+    "evidence_excerpts": {
+      "type": "array",
+      "items": {
+        "$ref": "evidence-excerpt.schema.json"
+      }
+    }
+  }
+}
